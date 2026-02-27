@@ -1,0 +1,9 @@
+\t (00:00:00) padstack_editor 17.4 S013 Windows SPB 64-bit Edition
+\t (00:00:00)     Journal start - Sun Mar  5 22:04:18 2023
+\t (00:00:00)         Host=DESKTOP-3FOQ81C User=Zack Pid=2084 CPUs=12
+\t (00:00:00) CmdLine= padstack_editor -mpssession Zack -file C:/Users/Zack/AppData/Local/Temp/#Taaaajk11008.tmp -pname VIA-1 -data C:/Users/Zack/AppData/Local/Temp/#Taaaajn11008.tmp
+\t (00:00:00) 
+\d (00:00:02) QtSignal MainWindow Open triggered
+\d (00:00:10) QtFillin "sm40x40.pad"
+\d (00:00:13) QtSignal MainWindow UpdateToDesignExit triggered
+\t (00:00:13)     Journal end - Sun Mar  5 22:04:31 2023

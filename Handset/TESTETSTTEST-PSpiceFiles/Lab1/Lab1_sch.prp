@@ -1,0 +1,782 @@
+("FILE_TYPE"	"PMAP File"
+    ("devices"
+        ("NFET3")
+        ("VDC")
+        ("PFET3")
+        ("NFET4")
+        ("PFET4")
+    )
+    ("instances"
+        ("M1"
+            ("device_name"	"NFET3")
+            ("pspice_path"	"M_M1")
+            ("level"	"0")
+            ("model_params"
+                ("W"
+                    ("value"	"20e-6")
+                    ("pspice_param"	"W")
+                )
+                ("AD"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AD")
+                )
+                ("AS"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AS")
+                )
+                ("L"
+                    ("value"	"0.5e-6")
+                    ("pspice_param"	"L")
+                )
+                ("M"
+                    ("value"	"")
+                    ("pspice_param"	"M")
+                )
+                ("NRB"
+                    ("value"	"")
+                    ("pspice_param"	"NRB")
+                )
+                ("NRD"
+                    ("value"	"")
+                    ("pspice_param"	"NRD")
+                )
+                ("NRG"
+                    ("value"	"")
+                    ("pspice_param"	"NRG")
+                )
+                ("NRS"
+                    ("value"	"")
+                    ("pspice_param"	"NRS")
+                )
+                ("PD"
+                    ("value"	"")
+                    ("pspice_param"	"PD")
+                )
+                ("PS"
+                    ("value"	"")
+                    ("pspice_param"	"PS")
+                )
+            )
+        )
+        ("V1"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V1")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"0")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("V2"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V2")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"0")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("M2"
+            ("device_name"	"PFET3")
+            ("pspice_path"	"M_M2")
+            ("level"	"0")
+            ("model_params"
+                ("AD"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AD")
+                )
+                ("AS"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AS")
+                )
+                ("L"
+                    ("value"	"0.5e-6")
+                    ("pspice_param"	"L")
+                )
+                ("M"
+                    ("value"	"")
+                    ("pspice_param"	"M")
+                )
+                ("NRB"
+                    ("value"	"")
+                    ("pspice_param"	"NRB")
+                )
+                ("NRD"
+                    ("value"	"")
+                    ("pspice_param"	"NRD")
+                )
+                ("NRG"
+                    ("value"	"")
+                    ("pspice_param"	"NRG")
+                )
+                ("NRS"
+                    ("value"	"")
+                    ("pspice_param"	"NRS")
+                )
+                ("PD"
+                    ("value"	"")
+                    ("pspice_param"	"PD")
+                )
+                ("PS"
+                    ("value"	"")
+                    ("pspice_param"	"PS")
+                )
+                ("W"
+                    ("value"	"5e-6")
+                    ("pspice_param"	"W")
+                )
+            )
+        )
+        ("V3"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V3")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"0")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("V4"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V4")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"0")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("M3"
+            ("device_name"	"NFET4")
+            ("pspice_path"	"M_M3")
+            ("level"	"0")
+            ("model_params"
+                ("AD"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AD")
+                )
+                ("AS"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AS")
+                )
+                ("L"
+                    ("value"	"0.5e-6")
+                    ("pspice_param"	"L")
+                )
+                ("M"
+                    ("value"	"")
+                    ("pspice_param"	"M")
+                )
+                ("NRB"
+                    ("value"	"")
+                    ("pspice_param"	"NRB")
+                )
+                ("NRD"
+                    ("value"	"")
+                    ("pspice_param"	"NRD")
+                )
+                ("NRG"
+                    ("value"	"")
+                    ("pspice_param"	"NRG")
+                )
+                ("NRS"
+                    ("value"	"")
+                    ("pspice_param"	"NRS")
+                )
+                ("PD"
+                    ("value"	"")
+                    ("pspice_param"	"PD")
+                )
+                ("PS"
+                    ("value"	"")
+                    ("pspice_param"	"PS")
+                )
+                ("W"
+                    ("value"	"5e-6")
+                    ("pspice_param"	"W")
+                )
+            )
+        )
+        ("V6"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V6")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"0")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("V7"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V7")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"-0.5")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("M4"
+            ("device_name"	"NFET4")
+            ("pspice_path"	"M_M4")
+            ("level"	"0")
+            ("model_params"
+                ("AD"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AD")
+                )
+                ("AS"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AS")
+                )
+                ("L"
+                    ("value"	"0.5e-6")
+                    ("pspice_param"	"L")
+                )
+                ("M"
+                    ("value"	"")
+                    ("pspice_param"	"M")
+                )
+                ("NRB"
+                    ("value"	"")
+                    ("pspice_param"	"NRB")
+                )
+                ("NRD"
+                    ("value"	"")
+                    ("pspice_param"	"NRD")
+                )
+                ("NRG"
+                    ("value"	"")
+                    ("pspice_param"	"NRG")
+                )
+                ("NRS"
+                    ("value"	"")
+                    ("pspice_param"	"NRS")
+                )
+                ("PD"
+                    ("value"	"")
+                    ("pspice_param"	"PD")
+                )
+                ("PS"
+                    ("value"	"")
+                    ("pspice_param"	"PS")
+                )
+                ("W"
+                    ("value"	"5e-6")
+                    ("pspice_param"	"W")
+                )
+            )
+        )
+        ("V9"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V9")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"0")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("V11"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V11")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"1")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("M5"
+            ("device_name"	"NFET4")
+            ("pspice_path"	"M_M5")
+            ("level"	"0")
+            ("model_params"
+                ("AD"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AD")
+                )
+                ("AS"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AS")
+                )
+                ("L"
+                    ("value"	"0.5e-6")
+                    ("pspice_param"	"L")
+                )
+                ("M"
+                    ("value"	"")
+                    ("pspice_param"	"M")
+                )
+                ("NRB"
+                    ("value"	"")
+                    ("pspice_param"	"NRB")
+                )
+                ("NRD"
+                    ("value"	"")
+                    ("pspice_param"	"NRD")
+                )
+                ("NRG"
+                    ("value"	"")
+                    ("pspice_param"	"NRG")
+                )
+                ("NRS"
+                    ("value"	"")
+                    ("pspice_param"	"NRS")
+                )
+                ("PD"
+                    ("value"	"")
+                    ("pspice_param"	"PD")
+                )
+                ("PS"
+                    ("value"	"")
+                    ("pspice_param"	"PS")
+                )
+                ("W"
+                    ("value"	"5e-6")
+                    ("pspice_param"	"W")
+                )
+            )
+        )
+        ("M6"
+            ("device_name"	"NFET4")
+            ("pspice_path"	"M_M6")
+            ("level"	"0")
+            ("model_params"
+                ("AD"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AD")
+                )
+                ("AS"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AS")
+                )
+                ("L"
+                    ("value"	"0.5e-6")
+                    ("pspice_param"	"L")
+                )
+                ("M"
+                    ("value"	"")
+                    ("pspice_param"	"M")
+                )
+                ("NRB"
+                    ("value"	"")
+                    ("pspice_param"	"NRB")
+                )
+                ("NRD"
+                    ("value"	"")
+                    ("pspice_param"	"NRD")
+                )
+                ("NRG"
+                    ("value"	"")
+                    ("pspice_param"	"NRG")
+                )
+                ("NRS"
+                    ("value"	"")
+                    ("pspice_param"	"NRS")
+                )
+                ("PD"
+                    ("value"	"")
+                    ("pspice_param"	"PD")
+                )
+                ("PS"
+                    ("value"	"")
+                    ("pspice_param"	"PS")
+                )
+                ("W"
+                    ("value"	"5e-6")
+                    ("pspice_param"	"W")
+                )
+            )
+        )
+        ("V13"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V13")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"0.5")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("M7"
+            ("device_name"	"PFET4")
+            ("pspice_path"	"M_M7")
+            ("level"	"0")
+            ("model_params"
+                ("AD"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AD")
+                )
+                ("AS"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AS")
+                )
+                ("L"
+                    ("value"	"0.5e-6")
+                    ("pspice_param"	"L")
+                )
+                ("M"
+                    ("value"	"")
+                    ("pspice_param"	"M")
+                )
+                ("NRB"
+                    ("value"	"")
+                    ("pspice_param"	"NRB")
+                )
+                ("NRD"
+                    ("value"	"")
+                    ("pspice_param"	"NRD")
+                )
+                ("NRG"
+                    ("value"	"")
+                    ("pspice_param"	"NRG")
+                )
+                ("NRS"
+                    ("value"	"")
+                    ("pspice_param"	"NRS")
+                )
+                ("PD"
+                    ("value"	"")
+                    ("pspice_param"	"PD")
+                )
+                ("PS"
+                    ("value"	"")
+                    ("pspice_param"	"PS")
+                )
+                ("W"
+                    ("value"	"5e-6")
+                    ("pspice_param"	"W")
+                )
+            )
+        )
+        ("V14"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V14")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"0")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("V15"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V15")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"3.5")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("V17"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V17")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"3")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("M8"
+            ("device_name"	"PFET4")
+            ("pspice_path"	"M_M8")
+            ("level"	"0")
+            ("model_params"
+                ("AD"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AD")
+                )
+                ("AS"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AS")
+                )
+                ("L"
+                    ("value"	"0.5e-6")
+                    ("pspice_param"	"L")
+                )
+                ("M"
+                    ("value"	"")
+                    ("pspice_param"	"M")
+                )
+                ("NRB"
+                    ("value"	"")
+                    ("pspice_param"	"NRB")
+                )
+                ("NRD"
+                    ("value"	"")
+                    ("pspice_param"	"NRD")
+                )
+                ("NRG"
+                    ("value"	"")
+                    ("pspice_param"	"NRG")
+                )
+                ("NRS"
+                    ("value"	"")
+                    ("pspice_param"	"NRS")
+                )
+                ("PD"
+                    ("value"	"")
+                    ("pspice_param"	"PD")
+                )
+                ("PS"
+                    ("value"	"")
+                    ("pspice_param"	"PS")
+                )
+                ("W"
+                    ("value"	"5e-6")
+                    ("pspice_param"	"W")
+                )
+            )
+        )
+        ("V19"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V19")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"2.5")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("M9"
+            ("device_name"	"PFET4")
+            ("pspice_path"	"M_M9")
+            ("level"	"0")
+            ("model_params"
+                ("AD"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AD")
+                )
+                ("AS"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AS")
+                )
+                ("L"
+                    ("value"	"0.5e-6")
+                    ("pspice_param"	"L")
+                )
+                ("M"
+                    ("value"	"")
+                    ("pspice_param"	"M")
+                )
+                ("NRB"
+                    ("value"	"")
+                    ("pspice_param"	"NRB")
+                )
+                ("NRD"
+                    ("value"	"")
+                    ("pspice_param"	"NRD")
+                )
+                ("NRG"
+                    ("value"	"")
+                    ("pspice_param"	"NRG")
+                )
+                ("NRS"
+                    ("value"	"")
+                    ("pspice_param"	"NRS")
+                )
+                ("PD"
+                    ("value"	"")
+                    ("pspice_param"	"PD")
+                )
+                ("PS"
+                    ("value"	"")
+                    ("pspice_param"	"PS")
+                )
+                ("W"
+                    ("value"	"5e-6")
+                    ("pspice_param"	"W")
+                )
+            )
+        )
+        ("M10"
+            ("device_name"	"PFET4")
+            ("pspice_path"	"M_M10")
+            ("level"	"0")
+            ("model_params"
+                ("AD"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AD")
+                )
+                ("AS"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AS")
+                )
+                ("L"
+                    ("value"	"0.5e-6")
+                    ("pspice_param"	"L")
+                )
+                ("M"
+                    ("value"	"")
+                    ("pspice_param"	"M")
+                )
+                ("NRB"
+                    ("value"	"")
+                    ("pspice_param"	"NRB")
+                )
+                ("NRD"
+                    ("value"	"")
+                    ("pspice_param"	"NRD")
+                )
+                ("NRG"
+                    ("value"	"")
+                    ("pspice_param"	"NRG")
+                )
+                ("NRS"
+                    ("value"	"")
+                    ("pspice_param"	"NRS")
+                )
+                ("PD"
+                    ("value"	"")
+                    ("pspice_param"	"PD")
+                )
+                ("PS"
+                    ("value"	"")
+                    ("pspice_param"	"PS")
+                )
+                ("W"
+                    ("value"	"5e-6")
+                    ("pspice_param"	"W")
+                )
+            )
+        )
+        ("V21"
+            ("device_name"	"VDC")
+            ("pspice_path"	"V_V21")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"2")
+                    ("pspice_param"	"DC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+            )
+        )
+        ("M11"
+            ("device_name"	"NFET3")
+            ("pspice_path"	"M_M11")
+            ("level"	"0")
+            ("model_params"
+                ("W"
+                    ("value"	"5e-6")
+                    ("pspice_param"	"W")
+                )
+                ("AD"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AD")
+                )
+                ("AS"
+                    ("value"	"7.5e-12")
+                    ("pspice_param"	"AS")
+                )
+                ("L"
+                    ("value"	"0.5e-6")
+                    ("pspice_param"	"L")
+                )
+                ("M"
+                    ("value"	"")
+                    ("pspice_param"	"M")
+                )
+                ("NRB"
+                    ("value"	"")
+                    ("pspice_param"	"NRB")
+                )
+                ("NRD"
+                    ("value"	"")
+                    ("pspice_param"	"NRD")
+                )
+                ("NRG"
+                    ("value"	"")
+                    ("pspice_param"	"NRG")
+                )
+                ("NRS"
+                    ("value"	"")
+                    ("pspice_param"	"NRS")
+                )
+                ("PD"
+                    ("value"	"")
+                    ("pspice_param"	"PD")
+                )
+                ("PS"
+                    ("value"	"")
+                    ("pspice_param"	"PS")
+                )
+            )
+        )
+    )
+)

@@ -1,0 +1,78 @@
+(ExpressProject "Lab2_ZackBethel"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "17.4-2019 S013 (3906575)  [12/6/2020]-[10/16/23]")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File "..\lib\ece221_lab2.olb"
+        (Type "Schematic Library")))
+    ("Allegro Netlist Directory" "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\lab2_zackbethel.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (PSPICE_Regenerate_Netlist_Flag "FALSE"))
+  (Folder "Layout")
+  (Folder "Outputs"
+    (File ".\lab2_zackbethel-pspicefiles\lab2\lab2.net"
+      (Type "Report")))
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles"
+      (ActiveProfile ".\lab2_zackbethel-pspicefiles\lab2\lab2.sim")
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\lab2_zackbethel-pspicefiles\lab2\lab2.sim"
+        (DisplayName "Lab2-Lab2")
+        (Type "PSpice Profile")))
+    (Folder "Model Libraries"
+      (Sort User)
+      (File ".\lab2_zackbethel-pspicefiles\lab2_zackbethel.lib"
+        (Type "PSpiceLibrary")
+        (DisplayName ".\lab2_zackbethel-pspicefiles\lab2_zackbethel.lib")))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (Folder "Logs")
+  (PartMRUSelector
+    (NFET3
+      (FullPartName "NFET3.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\ECE221_LAB2.OLB")
+      (DeviceIndex "0"))
+    (VDC
+      (FullPartName "VDC.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\ECE221_LAB2.OLB")
+      (DeviceIndex "0"))
+    (0
+      (LibraryName "C:\CADENCE\SPB_17.4\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (NFET4
+      (FullPartName "NFET4.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\ECE221_LAB2.OLB")
+      (DeviceIndex "0")))
+  (MPSSessionName "Zack")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "C:\Users\Zack\Tutorial\Handset\lab2_zackbethel.dsn")
+      (Path "Design Resources"
+         "C:\Users\Zack\Tutorial\Handset\lab2_zackbethel.dsn" "Lab2")
+      (Path "Design Resources"
+         "C:\Users\Zack\Tutorial\Handset\lab2_zackbethel.dsn" "Design Cache")
+      (Path "Design Resources" "Library")
+      (Path "Design Resources" "Library"
+         "C:\Users\Zack\Tutorial\lib\ece221_lab2.olb")
+      (Path "Outputs")
+      (Path "PSpice Resources")
+      (Path "PSpice Resources" "Model Libraries")
+      (Path "PSpice Resources" "Simulation Profiles"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 612"))
+      (Tab 0))))

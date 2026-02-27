@@ -1,0 +1,124 @@
+
+**** 10/17/23 13:18:27 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "Lab2-Lab2_v2_zackB"  [ c:\users\zack\tutorial\handset\lab2_v2_zackb-pspicefiles\lab2\lab2_v2_zackb.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Lab2_v2_zackB.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../lab2_v2_zackb-pspicefiles/lab2_v2_zackb.lib" 
+* From [PSPICE NETLIST] section of C:\Users\Zack\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.4.0\PSpice.ini file:
+.lib "C:\Cadence\SPB_17.4\tools\pspice\library\Razavi.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.DC LIN V_V2 0 3 0.01 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\Lab2.net" 
+
+
+
+**** INCLUDING Lab2.net ****
+* source LAB2_V2_ZACKB
+M_M1         N00677 N00670 0 0 NFET3-05u  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+M_M2         N00677 N00670 0 0 NFET3-1u  
++ L=1e-6  
++ W=10e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+M_M3         N00677 N00670 0 0 NFET3-2u  
++ L=2e-6  
++ W=20e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V1         N00670 0 1.6
+V_V2         N00677 0 3
+
+**** RESUMING Lab2_v2_zackB.cir ****
+.END
+
+**** 10/17/23 13:18:27 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "Lab2-Lab2_v2_zackB"  [ c:\users\zack\tutorial\handset\lab2_v2_zackb-pspicefiles\lab2\lab2_v2_zackb.sim ] 
+
+
+ ****     MOSFET MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               NFET3-05u       NFET3-1u        NFET3-2u        
+               NMOS            NMOS            NMOS            
+       LEVEL    1               1               1            
+           L  100.000000E-06  100.000000E-06  100.000000E-06 
+           W  100.000000E-06  100.000000E-06  100.000000E-06 
+          LD   80.000000E-09   80.000000E-09   80.000000E-09 
+         VTO     .7              .7              .7          
+          KP  134.288900E-06  134.288900E-06  134.288900E-06 
+       GAMMA     .45             .45             .45         
+         PHI     .9              .9              .9          
+      LAMBDA     .1             3.500000E-03    1.700000E-03 
+          IS   10.000000E-15   10.000000E-15   10.000000E-15 
+          JS   10.000000E-09   10.000000E-09   10.000000E-09 
+          PB     .9              .9              .9          
+        PBSW     .9              .9              .9          
+          CJ  560.000000E-06  560.000000E-06  560.000000E-06 
+        CJSW    3.500000E-12    3.500000E-12    3.500000E-12 
+          MJ     .45             .45             .45         
+        MJSW     .2              .2              .2          
+        CGSO    0               0               0            
+        CGDO   10.000000E-12   10.000000E-12   10.000000E-12 
+        CGBO    0               0               0            
+        NSUB  900.000000E+12  900.000000E+12  900.000000E+12 
+         TOX    9.000000E-09    9.000000E-09    9.000000E-09 
+          XJ    0               0               0            
+          UO  350             350             350            
+       UCRIT   10.000000E+03   10.000000E+03   10.000000E+03 
+      DIOMOD    1               1               1            
+         VFB    0               0               0            
+        LETA    0               0               0            
+        WETA    0               0               0            
+          U0    0               0               0            
+        TEMP    0               0               0            
+         VDD    5               5               5            
+       XPART    0               0               0            
+
+
+
+          JOB CONCLUDED
+
+**** 10/17/23 13:18:27 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "Lab2-Lab2_v2_zackB"  [ c:\users\zack\tutorial\handset\lab2_v2_zackb-pspicefiles\lab2\lab2_v2_zackb.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  License check-out time            =       15.14
+  Total job time (using Solver 1)   =         .02
+

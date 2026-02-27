@@ -1,0 +1,47 @@
+A!FUNC_LOGICAL_PATH!COMP_DEVICE_TYPE!REFDES!FUNC_PRIM_FILE!COMP_PARENT_PPT!COMP_PARENT_PPT_PART!COMP_PARENT_PART_TYPE!FUNC_SCH_SIZE!FUNC_HAS_FIXED_SIZE!FUNC_DES!FUNC_GROUP!FUNC_ROOM!FUNC_CDS_FSP_UID!FUNC_NO_SWAP_PIN!FUNC_HARD_LOCATION!FUNC_NO_SWAP_GATE_EXT!FUNC_CDS_FSP_MAPPED_CELL!FUNC_CDS_FSP_FPGA_SYMBOL!FUNC_CDS_FSP_TERM_TYPE!FUNC_CDS_FSP_TERM_NAME!FUNC_ROOM!FUNC_GROUP!FUNC_CDS_FSP_TERM_INDEX!FUNC_CDS_FSP_INSTANCE_ID!FUNC_NO_SWAP_GATE!FUNC_NO_XNET_CONNECTION!FUNC_CDS_FSP_IS_FPGA!
+J!C:/Users/Zack/Tutorial/Handset/pcb/ee174tutorial.brd!Sun Mar  5 17:22:56 2023!-8000.0!-2000.0!14000.0!15000.0!0.1!mils!EE174TUTORIAL!10.400000 mil!2!UP TO DATE!
+S!@ee174tutorial.handset(sch_1):ins1039@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1 UF!C1!.\chipsView.dat!!!!!!F44!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins337@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1UF!C2!.\chipsView.dat!!!!!!F43!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins353@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1UF!C3!.\chipsView.dat!!!!!!F42!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins287@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1UF!C4!.\chipsView.dat!!!!!!F41!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins271@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1UF!C5!.\chipsView.dat!!!!!!F40!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins1412@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_10NF!C6!.\chipsView.dat!!!!!!F39!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins369@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1NF!C7!.\chipsView.dat!!!!!!F38!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins141@ee174tutorial.\diode schottky.normal\(chips)!DIODE SCHOTTKY_AX400_35D_1N5818!D1!.\chipsView.dat!!!!!!F37!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins312@ee174tutorial.\led.normal\(chips)!LED_SMD_0805_21_GREEN!D2!.\chipsView.dat!!!!!!F36!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins1387@ee174tutorial.\led.normal\(chips)!LED_SMD_0805_21_RED!D3!.\chipsView.dat!!!!!!F35!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!J1!.\chipsView.dat!!!!!!F34!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins1080@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!J2!.\chipsView.dat!!!!!!F33!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins1112@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!J4!.\chipsView.dat!!!!!!F32!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins164@ee174tutorial.\2pin header.normal\(chips)!2PIN HEADER_BCON_2X1V_100S_1SQ_42D_2PIN HEADER!J3!.\chipsView.dat!!!!!!F31!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins1249@ee174tutorial.\2pin header.normal\(chips)!2PIN HEADER_BCON_2X1V_100S_1SQ_42D_2PIN HEADER!J6!.\chipsView.dat!!!!!!F30!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins1218@ee174tutorial.\jumper3.normal\(chips)!JUMPER3_BCON_3X2V_100S_42D_JUMPER3!J5!.\chipsView.dat!!!!!!F29!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins1274@ee174tutorial.\tps1120_0.normal\(chips)!TPS1120_0_SOJ50_8_WB150_L150_TPS1120!Q1!.\chipsView.dat!!!!!!F28!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins1307@ee174tutorial.\tps1120_0.normal\(chips)!TPS1120_0_SOJ50_8_WB150_L150_TPS1120!Q1!.\chipsView.dat!!!!!!F27!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins1014@ee174tutorial.\r.normal\(chips)!R_SMR0805_1M!R1!.\chipsView.dat!!!!!!F26!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins217@ee174tutorial.\r.normal\(chips)!R_SMR0805_1K!R10!.\chipsView.dat!!!!!!F25!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins1362@ee174tutorial.\r.normal\(chips)!R_SMR0805_1K!R11!.\chipsView.dat!!!!!!F24!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins410@ee174tutorial.\r.normal\(chips)!R_SMR0805_4.7K!R2!.\chipsView.dat!!!!!!F23!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins426@ee174tutorial.\r.normal\(chips)!R_SMR0805_470!R3!.\chipsView.dat!!!!!!F22!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins394@ee174tutorial.\r.normal\(chips)!R_SMR0805_120K!R4!.\chipsView.dat!!!!!!F21!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins201@ee174tutorial.\r.normal\(chips)!R_SMR0805_624!R5!.\chipsView.dat!!!!!!F20!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins185@ee174tutorial.\r.normal\(chips)!R_SMR0805_240!R6!.\chipsView.dat!!!!!!F19!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins1169@ee174tutorial.\r.normal\(chips)!R_SMR0805_47K!R7!.\chipsView.dat!!!!!!F18!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins1185@ee174tutorial.\r.normal\(chips)!R_SMR0805_47K!R8!.\chipsView.dat!!!!!!F17!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins1153@ee174tutorial.\r.normal\(chips)!R_SMR0805_47K!R9!.\chipsView.dat!!!!!!F16!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins993@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!SW1!.\chipsView.dat!!!!!!F15!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins981@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!SW2!.\chipsView.dat!!!!!!F14!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins969@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!SW3!.\chipsView.dat!!!!!!F13!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins957@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!SW4!.\chipsView.dat!!!!!!F12!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins945@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!SW5!.\chipsView.dat!!!!!!F11!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins933@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!SW6!.\chipsView.dat!!!!!!F10!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins921@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!SW7!.\chipsView.dat!!!!!!F9!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins909@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!SW8!.\chipsView.dat!!!!!!F8!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins244@ee174tutorial.\sw_sl_spdt.normal\(chips)!SW_SL_SPDT_SPDT_EG1206_SW_SL_SPDT!SW9!.\chipsView.dat!!!!!!F7!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!U1!.\chipsView.dat!!!!!!F6!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!U2!.\chipsView.dat!!!!!!F5!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins18447@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!U3!.\chipsView.dat!!!!!!F4!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins498@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!U3!.\chipsView.dat!!!!!!F3!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins539@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!U3!.\chipsView.dat!!!!!!F2!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins580@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!U3!.\chipsView.dat!!!!!!F1!!!!!!!!!!!!!!!!!!
+S!@ee174tutorial.handset(sch_1):ins112@ee174tutorial.\lm317a/sot223_2.normal\(chips)!LM317A/SOT223_2_SMSOT223_1234_LM317A/SOT223!U4!.\chipsView.dat!!!!!!F0!!!!!!!!!!!!!!!!!!

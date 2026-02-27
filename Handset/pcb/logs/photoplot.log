@@ -1,0 +1,303 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    ARTWORK LOG                                                      )
+(                                                                     )
+(    Drawing          : ee174tutorial.brd                             )
+(    Software Version : 17.4S013                                      )
+(    Date/Time        : Sat Mar 11 00:35:21 2023                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+ ---- Photoplot outline rectangle not found; using drawing extents.
+
+
+
+Results from parameter file ...
+    DEVICE-TYPE           GERBER_RS274X
+    OUTPUT-UNITS          INCHES
+    FILM-SIZE             2400000 1600000
+    FORMAT                2.5
+    ABORT-ON-ERROR        NO
+    SCALE                 1
+    SUPPRESS-LEAD-ZEROES  YES
+    SUPPRESS-TRAIL-ZEROES NO
+    SUPPRESS-EQUAL        YES
+    UNDEF-APT-CONT        NO
+
+
+
+================================================================
+     PROCESSING FILM < TOP >
+     TO FILE < C:/Users/Zack/Tutorial/Handset/pcb/artwork/TOP.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.0
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0
+  Offset y:                           0.0
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01200                                  DARK 
+  CIRCLE     0.02500                                  DARK 
+  CIRCLE     0.03000                                  DARK 
+  CIRCLE     0.05200                                  DARK 
+  CIRCLE     0.05600                                  DARK 
+  CIRCLE     0.05800                                  DARK 
+  CIRCLE     0.06000                                  DARK 
+  CIRCLE     0.06200                                  DARK 
+  CIRCLE     0.10900                                  DARK 
+  SQUARE     0.05000                     0.000 NO     DARK 
+  SQUARE     0.05200                     0.000 NO     DARK 
+  SQUARE     0.05800                     0.000 NO     DARK 
+  SQUARE     0.06200                     0.000 NO     DARK 
+  RECTANGLE  0.07600     x 0.04800      90.000 NO     DARK 
+  RECTANGLE  0.08600     x 0.02400      90.000 NO     DARK 
+  OBLONG     0.08600     x 0.02400      90.000 NO     DARK 
+
+     TOP created.
+
+
+================================================================
+     PROCESSING FILM < BOTTOM >
+     TO FILE < C:/Users/Zack/Tutorial/Handset/pcb/artwork/BOTTOM.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.0
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0
+  Offset y:                           0.0
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01200                                  DARK 
+  CIRCLE     0.02500                                  DARK 
+  CIRCLE     0.03000                                  DARK 
+  CIRCLE     0.05000                                  DARK 
+  CIRCLE     0.05200                                  DARK 
+  CIRCLE     0.05600                                  DARK 
+  CIRCLE     0.05800                                  DARK 
+  CIRCLE     0.06000                                  DARK 
+  CIRCLE     0.06200                                  DARK 
+  CIRCLE     0.10900                                  DARK 
+  SQUARE     0.05000                     0.000 NO     DARK 
+  SQUARE     0.05600                     0.000 NO     DARK 
+  SQUARE     0.05800                     0.000 NO     DARK 
+  SQUARE     0.06200                     0.000 NO     DARK 
+  RECTANGLE  0.04800     x 0.08800      90.000 NO     DARK 
+  RECTANGLE  0.14200     x 0.08800      90.000 NO     DARK 
+
+     BOTTOM created.
+
+
+================================================================
+     PROCESSING FILM < SMT >
+     TO FILE < C:/Users/Zack/Tutorial/Handset/pcb/artwork/SMT.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.0
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0
+  Offset y:                           0.0
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.05000                                  DARK 
+  CIRCLE     0.05600                                  DARK 
+  CIRCLE     0.05700                                  DARK 
+  CIRCLE     0.05800                                  DARK 
+  CIRCLE     0.06000                                  DARK 
+  CIRCLE     0.06700                                  DARK 
+  CIRCLE     0.11400                                  DARK 
+  CIRCLE     0.14500                                  DARK 
+  SQUARE     0.05000                     0.000 NO     DARK 
+  SQUARE     0.05600                     0.000 NO     DARK 
+  SQUARE     0.05800                     0.000 NO     DARK 
+  SQUARE     0.06700                     0.000 NO     DARK 
+  RECTANGLE  0.07600     x 0.04800      90.000 NO     DARK 
+  RECTANGLE  0.08600     x 0.02400      90.000 NO     DARK 
+  OBLONG     0.08600     x 0.02400      90.000 NO     DARK 
+
+     SMT created.
+
+
+================================================================
+     PROCESSING FILM < SMB >
+     TO FILE < C:/Users/Zack/Tutorial/Handset/pcb/artwork/SMB.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.0
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0
+  Offset y:                           0.0
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.05600                                  DARK 
+  CIRCLE     0.05700                                  DARK 
+  CIRCLE     0.05800                                  DARK 
+  CIRCLE     0.06000                                  DARK 
+  CIRCLE     0.06700                                  DARK 
+  CIRCLE     0.11400                                  DARK 
+  CIRCLE     0.14500                                  DARK 
+  SQUARE     0.05000                     0.000 NO     DARK 
+  SQUARE     0.05600                     0.000 NO     DARK 
+  SQUARE     0.05800                     0.000 NO     DARK 
+  SQUARE     0.06700                     0.000 NO     DARK 
+  RECTANGLE  0.04800     x 0.08800      90.000 NO     DARK 
+  RECTANGLE  0.14200     x 0.08800      90.000 NO     DARK 
+
+     SMB created.
+
+
+================================================================
+     PROCESSING FILM < SST >
+     TO FILE < C:/Users/Zack/Tutorial/Handset/pcb/artwork/SST.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.0
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0
+  Offset y:                           0.0
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.00500                                  DARK 
+  CIRCLE     0.00600                                  DARK 
+  CIRCLE     0.00800                                  DARK 
+  CIRCLE     0.02000                                  DARK 
+
+     SST created.
+
+
+================================================================
+     PROCESSING FILM < SSB >
+     TO FILE < C:/Users/Zack/Tutorial/Handset/pcb/artwork/SSB.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.0
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0
+  Offset y:                           0.0
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.00500                                  DARK 
+  CIRCLE     0.00600                                  DARK 
+  CIRCLE     0.00800                                  DARK 
+
+     SSB created.
+
+
+================================================================
+     PROCESSING FILM < MECH >
+     TO FILE < C:/Users/Zack/Tutorial/Handset/pcb/artwork/MECH.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.0
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.0
+  Offset y:                           0.0
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+    WARNING: rectangle or unfilled shape composed 0 width line found at (0.0 6000.0) in MIL
+           ... ignored.
+
+    WARNING: 0 width line found at (0.0 0.0) in MIL
+           ... ignored.
+
+    WARNING: rectangle or unfilled shape having Multiple 0 width lines; all will be treated the same as the first.
+           ... ignored.
+
+    WARNING: Multiple 0 width lines; all will be treated the same as the first.
+           ... ignored.
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.00500                                  DARK 
+  CIRCLE     0.05000                                  DARK 
+
+     MECH created with warnings
+
+
+------------------------------------------------------
+ SUMMARY:
+        TOP created.
+        BOTTOM created.
+        SMT created.
+        SMB created.
+        SST created.
+        SSB created.
+        MECH created with warnings
+
+ ARTWORK had warnings

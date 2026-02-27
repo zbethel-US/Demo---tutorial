@@ -1,0 +1,257 @@
+(ExpressProject "EE174Tutorial"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "17.4-2019 S013 (3906575)  [12/6/2020]-[02/28/23]")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File "..\lib\ee174tutorial.olb"
+        (Type "Schematic Library")))
+    ("Allegro Netlist Directory" "C:\Users\Zack\Tutorial\Handset\pcb")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\ee174tutorial.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (Board_sim_option "VHDL_flow")
+    (DRC_Scope "0")
+    (DRC_Action "0")
+    (DRC_Create_Warnings "TRUE")
+    (DRC_View_Output "TRUE")
+    (DRC_View_Output_Type "3")
+    (DRC_Preserved_Waived "FALSE")
+    (RUN_Online_Rules "TRUE")
+    (DRC_Run_Electrical_Rules "TRUE")
+    (DRC_Check_Single_Node_Nets "TRUE")
+    (DRC_Check_No_Driving_Source "TRUE")
+    (DRC_Check_Duplicate_NetNames "TRUE")
+    (DRC_Check_Off-Page_Connectors "TRUE")
+    (DRC_Check_Ports "TRUE")
+    (DRC_Check_Unconnected_Nets "TRUE")
+    (DRC_Check_Floating_Pins "TRUE")
+    (DRC_SDT_Compatibility "FALSE")
+    (DRC_Check_Single_Node_Nets_Online "TRUE")
+    (DRC_Check_No_Driving_Source_Online "TRUE")
+    (DRC_Check_Duplicate_NetNames_Online "TRUE")
+    (DRC_Check_Off-Page_Connectors_Online "TRUE")
+    (DRC_Check_Ports_Online "TRUE")
+    (DRC_Check_Unconnected_Nets_Online "TRUE")
+    (DRC_Check_Floating_Pins_Online "TRUE")
+    (DRC_Run_Electrical_Reports "TRUE")
+    (DRC_Report_Netnames "FALSE")
+    (DRC_Report_Off-grid_Objects "FALSE")
+    (DRC_Report_Ports_and_Off-page_Connectors "FALSE")
+    (DRC_Check_for_Misleading_TAP "FALSE")
+    (DRC_Run_Physical_Rules "TRUE")
+    (DRC_Check_Physical_Power_Pins_Visibility "TRUE")
+    (DRC_Check_PCB_Footprint_Property "FALSE")
+    (DRC_Check_Normal_Convert_View_Sync "FALSE")
+    (DRC_Check_Incorrect_PinGroup_Assignment "FALSE")
+    (DRC_Check_High_Speed_Props_Syntax "FALSE")
+    (DRC_Check_Missing_Pin_Numbers "FALSE")
+    (DRC_Check_Device_With_No_Pins "FALSE")
+    (DRC_Check_Power_Ground_Short "TRUE")
+    (DRC_Check_Name_Prop_For_HierBlocks "FALSE")
+    (DRC_Check_Physical_Power_Pins_Visibility_Online "TRUE")
+    (DRC_Check_PCB_Footprint_Property_Online "FALSE")
+    (DRC_Check_Normal_Convert_View_Sync_Online "FALSE")
+    (DRC_Check_Incorrect_PinGroup_Assignment_Online "FALSE")
+    (DRC_Check_Missing_Pin_Numbers_Online "FALSE")
+    (DRC_Check_Device_With_No_Pins_Online "FALSE")
+    (DRC_Check_Power_Ground_Short_Online "TRUE")
+    (DRC_Check_Name_Prop_For_HierBlocks_Online "FALSE")
+    (DRC_Run_Physical_Reports "TRUE")
+    (DRC_Visible_Power_pins "FALSE")
+    (DRC_Report_Unused_Part_Packages "FALSE")
+    (DRC_Type_Mismatch "FALSE")
+    (DRC_Identical_References "FALSE")
+    (DRC_Run_Custom_Rules "FALSE")
+    (DRC_Report_File "C:\USERS\ZACK\TUTORIAL\HANDSET\EE174TUTORIAL.DRC")
+    (Netlist_TAB "0")
+    ("Create Allegro Netlist" "TRUE")
+    ("View Allegro Netlist Files" "TRUE")
+    ("Allegro Netlist Create DCF File" "FALSE")
+    ("Update Allegro Board" "FALSE")
+    ("Allegro Netlist Output Board File" ".\allegro\ee174tutorial.brd")
+    ("Allegro Netlist Remove Etch" "FALSE")
+    ("Allegro Netlist Place Changed Component" "ALWAYS_REPLACE")
+    ("Allegro Netlist Open Board in Allegro" "ALLEGRO")
+    ("Allegro Setup Backup Versions" "1")
+    ("Allegro Setup Ignore Constraints" "FALSE")
+    ("Allegro Setup Part Type Length" "255")
+    ("Allegro Netlist Combine Property String" "PCB Footprint")
+    ("Allegro Netlist Ignore Fixed Property" "FALSE")
+    ("Allegro Netlist User Defined Property" "FALSE"))
+  (Folder "Layout"
+    (File ".\pcb\ee174tutorial.brd"
+      (Type "Board File")
+      (OutputBoard ".\pcb\ee174tutorial.brd")
+      (NetListPath ".\pcb")
+      (ActiveBoard "0")))
+  (Folder "Outputs"
+    (File ".\ee174tutorial.drc"
+      (Type "Report"))
+    (File ".\pcb\pstxnet.dat"
+      (Type "Report")
+      (DisplayName "pstxnet.dat"))
+    (File ".\pcb\pstxprt.dat"
+      (Type "Report")
+      (DisplayName "pstxprt.dat"))
+    (File ".\pcb\pstchip.dat"
+      (Type "Report")
+      (DisplayName "pstchip.dat")))
+  (Folder "Referenced Projects")
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (Folder "Logs")
+  (PartMRUSelector
+    (VCC_ARROW
+      (LibraryName "C:\CADENCE\SPB_17.4\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (VCC
+      (LibraryName "C:\CADENCE\SPB_17.4\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (OFFPAGELEFT-R
+      (LibraryName "C:\CADENCE\SPB_17.4\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (OFFPAGELEFT-L
+      (LibraryName "C:\CADENCE\SPB_17.4\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (GND
+      (LibraryName "C:\CADENCE\SPB_17.4\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    ("C NP"
+      (FullPartName "C NP.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "0"))
+    (LED
+      (FullPartName "LED.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "0"))
+    (R
+      (FullPartName "R.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "0"))
+    (TPS1120
+      (FullPartName "TPS1120.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "1"))
+    ("2Pin Header"
+      (FullPartName "2Pin Header.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "0"))
+    (JUMPER3
+      (FullPartName "JUMPER3.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "0"))
+    ("10Pin 1Row Header"
+      (FullPartName "10Pin 1Row Header.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "0"))
+    ("SW PUSHBUTTON"
+      (FullPartName "SW PUSHBUTTON.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "0"))
+    (JUMPER8
+      (FullPartName "JUMPER8.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "0"))
+    (HT12E
+      (FullPartName "HT12E.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "0"))
+    (ATF16V8BQL
+      (FullPartName "ATF16V8BQL.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "0"))
+    (74HC00
+      (FullPartName "74HC00.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "3"))
+    (SW_SL_SPDT
+      (FullPartName "SW_SL_SPDT.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "0"))
+    ("DIODE SCHOTTKY"
+      (FullPartName "DIODE SCHOTTKY.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "0"))
+    (LM317A/SOT223
+      (FullPartName "LM317A/SOT223.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\EE174TUTORIAL.OLB")
+      (DeviceIndex "0")))
+  (MPSSessionName "Zack")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "c:\users\zack\tutorial\handset\ee174tutorial.dsn")
+      (Path "Design Resources"
+         "c:\users\zack\tutorial\handset\ee174tutorial.dsn" "Handset")
+      (Path "Layout")
+      (Path "Outputs")
+      (Select "Design Resources"
+         "c:\users\zack\tutorial\handset\ee174tutorial.dsn" "Handset"
+         "2 Power and Oscillator"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 618"))
+      (Tab 0))
+    (Doc
+      (Type "TextFile")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 846 24 636"))
+      (Path "C:\Users\Zack\Tutorial\Handset\pcb\pstxnet.dat")
+      (Scroll "0"))
+    (Doc
+      (Type "TextFile")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 846 24 636"))
+      (Path "C:\Users\Zack\Tutorial\Handset\pcb\pstchip.dat")
+      (Scroll "0"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 846 24 636")
+        (Scroll "-22 -7")
+        (Zoom "56")
+        (Occurrence "/"))
+      (Path "C:\USERS\ZACK\TUTORIAL\HANDSET\EE174TUTORIAL.DSN")
+      (Schematic "Handset")
+      (Page "1 Revisions"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 846 24 636")
+        (Scroll "-22 -7")
+        (Zoom "56")
+        (Occurrence "/"))
+      (Path "C:\USERS\ZACK\TUTORIAL\HANDSET\EE174TUTORIAL.DSN")
+      (Schematic "Handset")
+      (Page "2 Power and Oscillator"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 862 1709 24 636")
+        (Scroll "-25 -7")
+        (Zoom "56")
+        (Occurrence "/"))
+      (Path "C:\USERS\ZACK\TUTORIAL\HANDSET\EE174TUTORIAL.DSN")
+      (Schematic "Handset")
+      (Page "3 Wireless Transmitter"))
+    (Doc
+      (Type "TextFile")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 846 24 636"))
+      (Path "C:\Users\Zack\Tutorial\Handset\pcb\pstxprt.dat")
+      (Scroll "0")))
+  (ISPCBBASICLICENSE "false"))

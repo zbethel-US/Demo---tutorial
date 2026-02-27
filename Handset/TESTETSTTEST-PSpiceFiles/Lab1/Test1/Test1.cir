@@ -1,0 +1,21 @@
+** Profile: "Lab1-Test1"  [ C:\Users\Zack\Tutorial\Handset\testetsttest-pspicefiles\lab1\test1.sim ] 
+
+** Creating circuit file "Test1.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Zack\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.4.0\PSpice.ini file:
+.lib "C:\Cadence\SPB_17.4\tools\pspice\library\Razavi.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.DC LIN V_V2 0 3 0.25 
++ LIN V_V1 0 3 0.5 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\Lab1.net" 
+
+
+.END

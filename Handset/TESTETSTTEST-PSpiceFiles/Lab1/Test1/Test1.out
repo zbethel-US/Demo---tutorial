@@ -1,0 +1,188 @@
+
+**** 10/10/23 18:32:21 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "Lab1-Test1"  [ C:\Users\Zack\Tutorial\Handset\testetsttest-pspicefiles\lab1\test1.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Test1.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Zack\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.4.0\PSpice.ini file:
+.lib "C:\Cadence\SPB_17.4\tools\pspice\library\Razavi.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.DC LIN V_V2 0 3 0.25 
++ LIN V_V1 0 3 0.5 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\Lab1.net" 
+
+
+
+**** INCLUDING Lab1.net ****
+* source TESTETSTTEST
+M_M1         N00448 N00330 0 0 NFET3  
++ L=0.5e-6  
++ W=20e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V1         N00330 0 0
+V_V2         N00448 0 0
+M_M2         0 N00884 N00872 N00872 PFET3  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V3         N00884 0 0
+V_V4         N00872 0 0
+M_M3         N01188 N01188 0 N01181 NFET4  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V6         N01188 0 0
+V_V7         N01181 0 -0.5
+M_M4         N01188 N01188 0 N03414 NFET4  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V9         N03414 0 0
+V_V11         N03722 0 1
+M_M5         N01188 N01188 0 N03722 NFET4  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+M_M6         N01188 N01188 0 N04042 NFET4  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V13         N04042 0 0.5
+M_M7         0 0 N05265 N05242 PFET4  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V14         N05265 0 0
+V_V15         N05242 0 3.5
+V_V17         N05894 0 3
+M_M8         0 0 N05265 N05894 PFET4  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V19         N06151 0 2.5
+M_M9         0 0 N05265 N06151 PFET4  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+M_M10         0 0 N05265 N06418 PFET4  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V21         N06418 0 2
+M_M11         N00448 N00330 0 0 NFET3  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+
+**** RESUMING Test1.cir ****
+.END
+
+WARNING(ORPSIM-15676): LAMBDA for MOSFET model PFET3 is unusually large and might cause non-convergence
+
+WARNING(ORPSIM-15676): LAMBDA for MOSFET model PFET4 is unusually large and might cause non-convergence
+
+**** 10/10/23 18:32:21 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "Lab1-Test1"  [ C:\Users\Zack\Tutorial\Handset\testetsttest-pspicefiles\lab1\test1.sim ] 
+
+
+ ****     MOSFET MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               NFET3           PFET3           NFET4           PFET4           
+               NMOS            PMOS            NMOS            PMOS            
+       LEVEL    1               1               1               1            
+           L  100.000000E-06  100.000000E-06  100.000000E-06  100.000000E-06 
+           W  100.000000E-06  100.000000E-06  100.000000E-06  100.000000E-06 
+          LD   80.000000E-09   90.000000E-09   80.000000E-09   90.000000E-09 
+         VTO     .7             -.8              .7             -.8          
+          KP  134.288900E-06   38.368260E-06  134.288900E-06   38.368260E-06 
+       GAMMA     .45             .4              .45             .4          
+         PHI     .9              .8              .9              .8          
+      LAMBDA     .1              .2              .1              .2          
+          IS   10.000000E-15   10.000000E-15   10.000000E-15   10.000000E-15 
+          JS   10.000000E-09    5.000000E-09   10.000000E-09    5.000000E-09 
+          PB     .9              .9              .9              .9          
+        PBSW     .9              .9              .9              .9          
+          CJ  560.000000E-06  940.000000E-06  560.000000E-06  940.000000E-06 
+        CJSW    3.500000E-12    3.200000E-12    3.500000E-12    3.200000E-12 
+          MJ     .45                             .45                         
+        MJSW     .2              .3              .2              .3          
+        CGSO    0               0               0               0            
+        CGDO   10.000000E-12  300.000000E-12   10.000000E-12  300.000000E-12 
+        CGBO    0               0               0               0            
+        NSUB  900.000000E+12  500.000000E+12  900.000000E+12  500.000000E+12 
+         TOX    9.000000E-09    9.000000E-09    9.000000E-09    9.000000E-09 
+          XJ    0               0               0               0            
+          UO  350             100             350             100            
+       UCRIT   10.000000E+03   10.000000E+03   10.000000E+03   10.000000E+03 
+      DIOMOD    1               1               1               1            
+         VFB    0               0               0               0            
+        LETA    0               0               0               0            
+        WETA    0               0               0               0            
+          U0    0               0               0               0            
+        TEMP    0               0               0               0            
+         VDD    5               5               5               5            
+       XPART    0               0               0               0            
+
+
+WARNING(ORPSIM-15676): LAMBDA for MOSFET model PFET3 is unusually large and might cause non-convergence
+
+WARNING(ORPSIM-15676): LAMBDA for MOSFET model PFET4 is unusually large and might cause non-convergence
+
+WARNING(ORPSIM-15676): LAMBDA for MOSFET model PFET3 is unusually large and might cause non-convergence
+
+WARNING(ORPSIM-15676): LAMBDA for MOSFET model PFET4 is unusually large and might cause non-convergence
+
+
+          JOB CONCLUDED
+
+**** 10/10/23 18:32:21 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "Lab1-Test1"  [ C:\Users\Zack\Tutorial\Handset\testetsttest-pspicefiles\lab1\test1.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  License check-out time            =        5.03
+  Total job time (using Solver 1)   =         .06
+

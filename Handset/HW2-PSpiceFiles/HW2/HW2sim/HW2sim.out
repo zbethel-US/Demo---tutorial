@@ -1,0 +1,157 @@
+
+**** 10/17/23 18:33:22 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "HW2-HW2sim"  [ C:\Users\Zack\Tutorial\Handset\hw2-pspicefiles\hw2\hw2sim.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "HW2sim.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Zack\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.4.0\PSpice.ini file:
+.lib "C:\Cadence\SPB_17.4\tools\pspice\library\Razavi.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.DC LIN V_V11 0 3 0.25 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\HW2.net" 
+
+
+
+**** INCLUDING HW2.net ****
+* source HW2
+M_M1         N00311 N00304 N00322 N00315 NFET4  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V1         N00304 0 1.9
+V_V2         N00315 0 0
+V_V3         N00311 0 1.5
+V_V4         N00322 0 1
+M_M2         N00828 N00832 N00808 N00808 PFET3  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+R_R1         0 N00828  1k TC=0,0 
+V_V5         N00832 0 1
+V_V6         N00808 0 0
+R_R2         0 N01105  1k TC=0,0 
+M_M3         N01105 N01097 N00808 N00808 PFET3  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V8         N01097 0 0
+V_V10         N01364 0 -1
+R_R3         0 N01372  1k TC=0,0 
+M_M4         N01372 N01364 N00808 N00808 PFET3  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+R_R4         N04261 N04219  1k TC=0,0 
+R_R5         N04269 N04219  1k TC=0,0 
+M_M5         N04261 N04261 0 0 NFET3  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V11         N04219 0 0
+M_M6         N04269 N04261 N04563 N04563 NFET3  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+R_R6         0 N04563  2k TC=0,0 
+
+**** RESUMING HW2sim.cir ****
+.END
+
+WARNING(ORPSIM-15676): LAMBDA for MOSFET model PFET3 is unusually large and might cause non-convergence
+
+**** 10/17/23 18:33:22 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "HW2-HW2sim"  [ C:\Users\Zack\Tutorial\Handset\hw2-pspicefiles\hw2\hw2sim.sim ] 
+
+
+ ****     MOSFET MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               NFET4           PFET3           NFET3           
+               NMOS            PMOS            NMOS            
+       LEVEL    1               1               1            
+           L  100.000000E-06  100.000000E-06  100.000000E-06 
+           W  100.000000E-06  100.000000E-06  100.000000E-06 
+          LD   80.000000E-09   90.000000E-09   80.000000E-09 
+         VTO     .7             -.8              .7          
+          KP  134.288900E-06   38.368260E-06  134.288900E-06 
+       GAMMA     .45             .4              .45         
+         PHI     .9              .8              .9          
+      LAMBDA     .1              .2              .1          
+          IS   10.000000E-15   10.000000E-15   10.000000E-15 
+          JS   10.000000E-09    5.000000E-09   10.000000E-09 
+          PB     .9              .9              .9          
+        PBSW     .9              .9              .9          
+          CJ  560.000000E-06  940.000000E-06  560.000000E-06 
+        CJSW    3.500000E-12    3.200000E-12    3.500000E-12 
+          MJ     .45                             .45         
+        MJSW     .2              .3              .2          
+        CGSO    0               0               0            
+        CGDO   10.000000E-12  300.000000E-12   10.000000E-12 
+        CGBO    0               0               0            
+        NSUB  900.000000E+12  500.000000E+12  900.000000E+12 
+         TOX    9.000000E-09    9.000000E-09    9.000000E-09 
+          XJ    0               0               0            
+          UO  350             100             350            
+       UCRIT   10.000000E+03   10.000000E+03   10.000000E+03 
+      DIOMOD    1               1               1            
+         VFB    0               0               0            
+        LETA    0               0               0            
+        WETA    0               0               0            
+          U0    0               0               0            
+        TEMP    0               0               0            
+         VDD    5               5               5            
+       XPART    0               0               0            
+
+
+WARNING(ORPSIM-15676): LAMBDA for MOSFET model PFET3 is unusually large and might cause non-convergence
+
+WARNING(ORPSIM-15676): LAMBDA for MOSFET model PFET3 is unusually large and might cause non-convergence
+
+
+          JOB CONCLUDED
+
+**** 10/17/23 18:33:22 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "HW2-HW2sim"  [ C:\Users\Zack\Tutorial\Handset\hw2-pspicefiles\hw2\hw2sim.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  License check-out time            =        1.33
+  Total job time (using Solver 1)   =         .02
+

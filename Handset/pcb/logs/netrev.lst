@@ -1,0 +1,85 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Allegro Netrev Import Logic                                      )
+(                                                                     )
+(    Drawing          : ee174tutorial.brd                             )
+(    Software Version : 17.4S013                                      )
+(    Date/Time        : Tue Feb 28 00:56:30 2023                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+------ Directives ------------
+
+Ripup etch:                  No
+Ripup delete first segment:  No
+Ripup retain bondwire:       No
+Ripup symbols:               Always
+Missing symbol has error:    No
+DRC update:                  Yes
+Schematic directory:         'C:/Users/Zack/Tutorial/Handset/pcb'
+Design Directory:            'C:/Users/Zack/Tutorial/Handset/pcb'
+Old design name:             'C:/Users/Zack/Tutorial/Handset/pcb/ee174tutorial.brd'
+New design name:             'C:/Users/Zack/Tutorial/Handset/pcb/ee174tutorial.brd'
+
+CmdLine: netrev -$ -i C:/Users/Zack/Tutorial/Handset/pcb -y 1 -h -q netrev_constraint_report.xml C:/Users/Zack/Tutorial/Handset/pcb/#Taaaaan15600.tmp
+
+------ Preparing to read pst files ------
+
+Starting to read C:/Users/Zack/Tutorial/Handset/pcb/pstchip.dat 
+   Finished reading C:/Users/Zack/Tutorial/Handset/pcb/pstchip.dat (00:00:00.03)
+Starting to read C:/Users/Zack/Tutorial/Handset/pcb/pstxprt.dat 
+   Finished reading C:/Users/Zack/Tutorial/Handset/pcb/pstxprt.dat (00:00:00.00)
+Starting to read C:/Users/Zack/Tutorial/Handset/pcb/pstxnet.dat 
+   Finished reading C:/Users/Zack/Tutorial/Handset/pcb/pstxnet.dat (00:00:00.00)
+
+------ Oversights/Warnings/Errors ------
+
+
+------ Library Paths ------
+MODULEPATH =  ../../lib/modules 
+
+PSMPATH =  ../../lib/symbols 
+           C:/Users/Zack/Tutorial/Lib/pcb_lib_Orcad/symbols 
+           ../symbols 
+           C:/Users/Zack/Tutorial/Lib/pcb_lib_Orcad/symbols/TM_DIODE 
+           C:/Users/Zack/Tutorial/Lib/symbols 
+           C:/Users/Zack/Tutorial/Lib/pcb_lib_Orcad/symbols/SM 
+           C:/Cadence/SPB_17.4/share/pcb/pcb_lib/symbols 
+
+PADPATH =  C:/Users/Zack/Tutorial/Lib/padstacks 
+           C:/Users/Zack/Tutorial/Lib/pcb_lib_Orcad/padstacks 
+           C:/Cadence/SPB_17.4/share/pcb/pcb_lib/symbols 
+
+
+------ Summary Statistics ------
+
+
+netrev run on Feb 28 0:56:30 2023
+   DESIGN NAME : 'EE174TUTORIAL'
+   PACKAGING ON Dec  6 2020 14:07:58
+
+   COMPILE 'logic'
+   CHECK_PIN_NAMES OFF
+   CROSS_REFERENCE OFF
+   FEEDBACK OFF
+   INCREMENTAL OFF
+   INTERFACE_TYPE PHYSICAL
+   MAX_ERRORS 500
+   MERGE_MINIMUM 5
+   NET_NAME_CHARS '#%&()*+-./:=>?@[]^_`|'
+   NET_NAME_LENGTH 24
+   OVERSIGHTS ON
+   REPLACE_CHECK OFF
+   SINGLE_NODE_NETS ON
+   SPLIT_MINIMUM 0
+   SUPPRESS   20
+   WARNINGS ON
+
+ No error detected
+ No oversight detected
+ No warning detected
+
+cpu time      0:00:41
+elapsed time  0:00:01
+

@@ -1,0 +1,56 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Dangling Line, Via and Antenna Report                            )
+(                                                                     )
+(    Drawing          : ee174tutorial.brd                             )
+(    Software Version : 17.4S013                                      )
+(    Date/Time        : Thu Mar 23 22:15:58 2023                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Report methodology:
+  - Dangling lines have at least one end not connected.
+  - Dangling vias have one or no connection
+      - Plus are not a test, thieving or netshort property via.
+  - Antenna vias do not have connections on their start and end layers.
+      - Plus they are not a thieving vias.
+      - Optionally, VOLTAGE nets, testvias and through vias can be suppressed with
+        the environment variable report_antennavia.
+      - Section may be suppressed by variable report_noantennavia.
+  - Not part of the current partition.
+  - To suppress items in dangle report add the OK_DANGLE property to the via
+    or connect line.
+
+<< Dangling Lines >>  - Location marked with a star (*) is dangling.
+  Net                 Layer                  Length       Location
+  ------------------------------------------------------------------------------------------
+  N02340               BOTTOM                   4.0     *(820.0 1400.0) to  (816.0 1400.0)
+  N02238               BOTTOM                   4.0     *(1000.0 1320.0) to  (1000.0 1316.0)
+  N02223               BOTTOM                   4.0      (884.0 1300.0) to *(880.0 1300.0)
+  N02223               BOTTOM                   4.0     *(1120.0 1400.0) to  (1116.0 1400.0)
+  N02140               BOTTOM                   5.4      (700.0 4784.0) to *(695.0 4785.0)
+  N01511               BOTTOM                   4.0      (700.0 1016.0) to *(700.0 1020.0)
+  N01437               TOP                     10.0     *(1060.0 300.0) to  (1050.0 300.0)
+  +4.5V                TOP                     10.0      (500.0 4900.0) to *(500.0 4910.0)
+  S7                   BOTTOM                  10.0      (900.0 2600.0) to *(900.0 2590.0)
+  S4                   BOTTOM                  10.0     *(1210.0 3370.0) to  (1200.0 3370.0)
+  N06236               TOP                      2.0      (1300.0 4700.0) to *(1300.0 4698.0)
+  N06236               TOP                      4.0     *(1446.0 5500.0) to  (1450.0 5500.0)
+
+
+<< Dangling Vias >>
+  Net                  Padstack               Location            Layers
+  ---------------------------------------------------------------------------
+  +4.5V                PAD30CIR20D          (450.0 1500.0)   TOP/BOTTOM 
+
+
+<< Antenna Vias >>
+  Net                  Padstack               Location            Layers
+  ---------------------------------------------------------------------------
+  +4.5V                PAD30CIR20D          (450.0 1500.0)   TOP/BOTTOM 
+
+<< Summary >>
+  Total dangling lines:      12
+  Total dangling vias:        1
+  Total antenna vias:         1

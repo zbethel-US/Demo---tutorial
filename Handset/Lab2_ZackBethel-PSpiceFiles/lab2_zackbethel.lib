@@ -1,0 +1,65 @@
+* PSpice Model Editor - Version 17.4.0
+*$
+* NMOS1 NMOS model
+* NMOS Level1 Model from table 2.1 page 37 from 
+* Razavi Design of Analog CMOS Integrated Circuits
+.MODEL NFET3-L2u NMOS
++ LEVEL=1
++ VTO=0.7
++ GAMMA=0.45
++ PHI=0.9
++ NSUB=9e+14
++ LD=0.08e-6
++ UO=350
++ LAMBDA=0.1
++ TOX=9e-9
++ PB=0.9
++ CJ=0.56e-3
++ CJSW=0.35e-11
++ MJ=0.45
++ MJSW=0.2
++ CGDO=10.000E-12
++ JS=1.0e-8
+*$
+* NMOS1 NMOS model
+* NMOS Level1 Model from table 2.1 page 37 from 
+* Razavi Design of Analog CMOS Integrated Circuits
+.MODEL NFET3-L1u NMOS
++ LEVEL=1
++ VTO=0.7
++ GAMMA=0.45
++ PHI=0.9
++ NSUB=9e+14
++ LD=0.08e-6
++ UO=350
++ LAMBDA=0.1
++ TOX=9e-9
++ PB=0.9
++ CJ=0.56e-3
++ CJSW=0.35e-11
++ MJ=0.45
++ MJSW=0.2
++ CGDO=10.000E-12
++ JS=1.0e-8
+*$
+* NMOS1 NMOS model
+* NMOS Level1 Model from table 2.1 page 37 from 
+* Razavi Design of Analog CMOS Integrated Circuits
+.MODEL NFET3_L0-5u NMOS 
++ LEVEL=1
++ VTO=0.7
++ GAMMA=0.45
++ PHI=0.9
++ NSUB=9e+14
++ LD=0.08e-6
++ UO=350
++ LAMBDA=0.1
++ TOX=9e-9
++ PB=0.9
++ CJ=0.56e-3
++ CJSW=0.35e-11
++ MJ=0.45
++ MJSW=0.2
++ CGDO=10.000E-12
++ JS=1.0e-8
+*$

@@ -1,0 +1,107 @@
+(ExpressProject "HW2"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "17.4-2019 S039 (4153571)  [11/4/2023]-[10/15/23]")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File "..\lib\hw2.olb"
+        (Type "Schematic Library")))
+    (Allegro Netlist Directory "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\hw2.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (PSPICE_Regenerate_Netlist_Flag "FALSE"))
+  (Folder "Layout")
+  (Folder "Outputs"
+    (File ".\hw2-pspicefiles\hw2\hw2.net"
+      (Type "Report")))
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles"
+      (ActiveProfile ".\hw2-pspicefiles\hw2\hw2sim.sim")
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\hw2-pspicefiles\hw2\hw2sim.sim"
+        (DisplayName "HW2-HW2sim")
+        (Type "PSpice Profile")))
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (Folder "Logs")
+  (MPSSessionName "Zack")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" "c:\users\zack\tutorial\handset\hw2.dsn")
+      (Path "Design Resources" "c:\users\zack\tutorial\handset\hw2.dsn" "HW2")
+      (Path "Design Resources" "c:\users\zack\tutorial\handset\hw2.dsn"
+         "Design Cache")
+      (Path "Design Resources" "Library")
+      (Path "Design Resources" "Library" "c:\users\zack\tutorial\lib\hw2.olb")
+      (Path "Outputs"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 618"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 5 24 5 1709 24 636")
+        (Scroll "218 218")
+        (Zoom "152")
+        (Occurrence "/"))
+      (Path "C:\USERS\ZACK\TUTORIAL\HANDSET\HW2.DSN")
+      (Schematic "HW2")
+      (Page "PAGE1"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 0 0 5 1709 24 636")
+        (Scroll "-148 172")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path "C:\USERS\ZACK\TUTORIAL\HANDSET\HW2.DSN")
+      (Schematic "HW2")
+      (Page "PAGE2"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1709 24 636")
+        (Scroll "0 0")
+        (Zoom "140")
+        (Occurrence "/"))
+      (Path "C:\USERS\ZACK\TUTORIAL\HANDSET\HW2.DSN")
+      (Schematic "HW2")
+      (Page "PAGE3")))
+  (PartMRUSelector
+    (0
+      (LibraryName "C:\CADENCE\SPB_17.4\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (VDC
+      (FullPartName "VDC.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\HW2.OLB")
+      (DeviceIndex "0"))
+    (NFET3
+      (FullPartName "NFET3.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\HW2.OLB")
+      (DeviceIndex "0"))
+    (R
+      (FullPartName "R.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\HW2.OLB")
+      (DeviceIndex "0"))
+    (PFET3
+      (FullPartName "PFET3.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\HW2.OLB")
+      (DeviceIndex "0"))
+    (NFET4
+      (FullPartName "NFET4.Normal")
+      (LibraryName "C:\USERS\ZACK\TUTORIAL\LIB\HW2.OLB")
+      (DeviceIndex "0"))))

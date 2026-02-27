@@ -1,0 +1,179 @@
+A!NET_NAME!REFDES!PIN_NUMBER!FUNC_LOGICAL_PATH!COMP_DEVICE_TYPE!FUNC_SCH_SIZE!FUNC_HAS_FIXED_SIZE!FUNC_DES!PIN_NET_SHORT!PIN_NO_SWAP_PIN!PIN_NO_PIN_ESCAPE!PIN_CDS_PINID!PIN_XNET_PINS!PIN_PIN_ESCAPE!PIN_PIN_SIGNAL_MODEL!PIN_NO_DRC!PIN_NO_SHAPE_CONNECT!
+J!C:/Users/Zack/Tutorial/Handset/pcb/ee174tutorial.brd!Sun Mar  5 17:22:56 2023!-8000.0!-2000.0!14000.0!15000.0!0.1!mils!EE174TUTORIAL!10.400000 mil!2!UP TO DATE!
+S!+4.5V!C1!1!@ee174tutorial.handset(sch_1):ins1039@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1 UF!!!F44!!!!!!!!!!
+S!GND!C1!2!@ee174tutorial.handset(sch_1):ins1039@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1 UF!!!F44!!!!!!!!!!
+S!N02216!C2!1!@ee174tutorial.handset(sch_1):ins337@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1UF!!!F43!!!!!!!!!!
+S!N02223!C2!2!@ee174tutorial.handset(sch_1):ins337@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1UF!!!F43!!!!!!!!!!
+S!N02340!C3!1!@ee174tutorial.handset(sch_1):ins353@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1UF!!!F42!!!!!!!!!!
+S!GND!C3!2!@ee174tutorial.handset(sch_1):ins353@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1UF!!!F42!!!!!!!!!!
+S!+4.5V!C4!1!@ee174tutorial.handset(sch_1):ins287@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1UF!!!F41!!!!!!!!!!
+S!GND!C4!2!@ee174tutorial.handset(sch_1):ins287@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1UF!!!F41!!!!!!!!!!
+S!N01449!C5!1!@ee174tutorial.handset(sch_1):ins271@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1UF!!!F40!!!!!!!!!!
+S!GND!C5!2!@ee174tutorial.handset(sch_1):ins271@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1UF!!!F40!!!!!!!!!!
+S!N_TXON!C6!1!@ee174tutorial.handset(sch_1):ins1412@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_10NF!!!F39!!!!!!!!!!
+S!GND!C6!2!@ee174tutorial.handset(sch_1):ins1412@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_10NF!!!F39!!!!!!!!!!
+S!+4.5V!C7!1!@ee174tutorial.handset(sch_1):ins369@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1NF!!!F38!!!!!!!!!!
+S!GND!C7!2!@ee174tutorial.handset(sch_1):ins369@ee174tutorial.\c np.normal\(chips)!C NP_SMC0805_0.1NF!!!F38!!!!!!!!!!
+S!N01437!D1!1!@ee174tutorial.handset(sch_1):ins141@ee174tutorial.\diode schottky.normal\(chips)!DIODE SCHOTTKY_AX400_35D_1N5818!!!F37!!!!!!!!!!
+S!N01449!D1!2!@ee174tutorial.handset(sch_1):ins141@ee174tutorial.\diode schottky.normal\(chips)!DIODE SCHOTTKY_AX400_35D_1N5818!!!F37!!!!!!!!!!
+S!+4.5V!D2!1!@ee174tutorial.handset(sch_1):ins312@ee174tutorial.\led.normal\(chips)!LED_SMD_0805_21_GREEN!!!F36!!!!!!!!!!
+S!N02140!D2!2!@ee174tutorial.handset(sch_1):ins312@ee174tutorial.\led.normal\(chips)!LED_SMD_0805_21_GREEN!!!F36!!!!!!!!!!
+S!N04592!D3!1!@ee174tutorial.handset(sch_1):ins1387@ee174tutorial.\led.normal\(chips)!LED_SMD_0805_21_RED!!!F35!!!!!!!!!!
+S!N04618!D3!2!@ee174tutorial.handset(sch_1):ins1387@ee174tutorial.\led.normal\(chips)!LED_SMD_0805_21_RED!!!F35!!!!!!!!!!
+S!ADDR0!J1!1!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!GND!J1!10!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!ADDR5!J1!11!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!GND!J1!12!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!ADDR6!J1!13!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!GND!J1!14!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!ADDR7!J1!15!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!GND!J1!16!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!GND!J1!2!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!ADDR1!J1!3!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!GND!J1!4!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!ADDR2!J1!5!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!GND!J1!6!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!ADDR3!J1!7!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!GND!J1!8!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!ADDR4!J1!9!@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)!JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8!!!F34!!!!!!!!!!
+S!GND!J2!1!@ee174tutorial.handset(sch_1):ins1080@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F33!!!!!!!!!!
+S!GND!J2!10!@ee174tutorial.handset(sch_1):ins1080@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F33!!!!!!!!!!
+S!!J2!2!@ee174tutorial.handset(sch_1):ins1080@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F33!!!!!!!!!!
+S!N06014!J2!3!@ee174tutorial.handset(sch_1):ins1080@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F33!!!!!!!!!!
+S!N04592!J2!4!@ee174tutorial.handset(sch_1):ins1080@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F33!!!!!!!!!!
+S!N04592!J2!5!@ee174tutorial.handset(sch_1):ins1080@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F33!!!!!!!!!!
+S!GND!J2!6!@ee174tutorial.handset(sch_1):ins1080@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F33!!!!!!!!!!
+S!N06038!J2!7!@ee174tutorial.handset(sch_1):ins1080@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F33!!!!!!!!!!
+S!N04592!J2!8!@ee174tutorial.handset(sch_1):ins1080@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F33!!!!!!!!!!
+S!GND!J2!9!@ee174tutorial.handset(sch_1):ins1080@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F33!!!!!!!!!!
+S!GND!J4!1!@ee174tutorial.handset(sch_1):ins1112@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F32!!!!!!!!!!
+S!GND!J4!10!@ee174tutorial.handset(sch_1):ins1112@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F32!!!!!!!!!!
+S!GND!J4!2!@ee174tutorial.handset(sch_1):ins1112@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F32!!!!!!!!!!
+S!DATA!J4!3!@ee174tutorial.handset(sch_1):ins1112@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F32!!!!!!!!!!
+S!N06236!J4!4!@ee174tutorial.handset(sch_1):ins1112@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F32!!!!!!!!!!
+S!N06558!J4!5!@ee174tutorial.handset(sch_1):ins1112@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F32!!!!!!!!!!
+S!N06038!J4!6!@ee174tutorial.handset(sch_1):ins1112@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F32!!!!!!!!!!
+S!!J4!7!@ee174tutorial.handset(sch_1):ins1112@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F32!!!!!!!!!!
+S!GND!J4!8!@ee174tutorial.handset(sch_1):ins1112@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F32!!!!!!!!!!
+S!GND!J4!9!@ee174tutorial.handset(sch_1):ins1112@ee174tutorial.\10pin 1row header.normal\(chips)!10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER!!!F32!!!!!!!!!!
+S!N01430!J3!1!@ee174tutorial.handset(sch_1):ins164@ee174tutorial.\2pin header.normal\(chips)!2PIN HEADER_BCON_2X1V_100S_1SQ_42D_2PIN HEADER!!!F31!!!!!!!!!!
+S!GND!J3!2!@ee174tutorial.handset(sch_1):ins164@ee174tutorial.\2pin header.normal\(chips)!2PIN HEADER_BCON_2X1V_100S_1SQ_42D_2PIN HEADER!!!F31!!!!!!!!!!
+S!N04592!J6!1!@ee174tutorial.handset(sch_1):ins1249@ee174tutorial.\2pin header.normal\(chips)!2PIN HEADER_BCON_2X1V_100S_1SQ_42D_2PIN HEADER!!!F30!!!!!!!!!!
+S!+4.5V!J6!2!@ee174tutorial.handset(sch_1):ins1249@ee174tutorial.\2pin header.normal\(chips)!2PIN HEADER_BCON_2X1V_100S_1SQ_42D_2PIN HEADER!!!F30!!!!!!!!!!
+S!GND!J5!1!@ee174tutorial.handset(sch_1):ins1218@ee174tutorial.\jumper3.normal\(chips)!JUMPER3_BCON_3X2V_100S_42D_JUMPER3!!!F29!!!!!!!!!!
+S!N06014!J5!2!@ee174tutorial.handset(sch_1):ins1218@ee174tutorial.\jumper3.normal\(chips)!JUMPER3_BCON_3X2V_100S_42D_JUMPER3!!!F29!!!!!!!!!!
+S!GND!J5!3!@ee174tutorial.handset(sch_1):ins1218@ee174tutorial.\jumper3.normal\(chips)!JUMPER3_BCON_3X2V_100S_42D_JUMPER3!!!F29!!!!!!!!!!
+S!N06558!J5!4!@ee174tutorial.handset(sch_1):ins1218@ee174tutorial.\jumper3.normal\(chips)!JUMPER3_BCON_3X2V_100S_42D_JUMPER3!!!F29!!!!!!!!!!
+S!GND!J5!5!@ee174tutorial.handset(sch_1):ins1218@ee174tutorial.\jumper3.normal\(chips)!JUMPER3_BCON_3X2V_100S_42D_JUMPER3!!!F29!!!!!!!!!!
+S!N06236!J5!6!@ee174tutorial.handset(sch_1):ins1218@ee174tutorial.\jumper3.normal\(chips)!JUMPER3_BCON_3X2V_100S_42D_JUMPER3!!!F29!!!!!!!!!!
+S!N04592!Q1!8!@ee174tutorial.handset(sch_1):ins1274@ee174tutorial.\tps1120_0.normal\(chips)!TPS1120_0_SOJ50_8_WB150_L150_TPS1120!!!F28!!!!!!!!!!
+S!N04592!Q1!7!@ee174tutorial.handset(sch_1):ins1274@ee174tutorial.\tps1120_0.normal\(chips)!TPS1120_0_SOJ50_8_WB150_L150_TPS1120!!!F28!!!!!!!!!!
+S!N_TXON!Q1!2!@ee174tutorial.handset(sch_1):ins1274@ee174tutorial.\tps1120_0.normal\(chips)!TPS1120_0_SOJ50_8_WB150_L150_TPS1120!!!F28!!!!!!!!!!
+S!+4.5V!Q1!1!@ee174tutorial.handset(sch_1):ins1274@ee174tutorial.\tps1120_0.normal\(chips)!TPS1120_0_SOJ50_8_WB150_L150_TPS1120!!!F28!!!!!!!!!!
+S!N04592!Q1!6!@ee174tutorial.handset(sch_1):ins1307@ee174tutorial.\tps1120_0.normal\(chips)!TPS1120_0_SOJ50_8_WB150_L150_TPS1120!!!F27!!!!!!!!!!
+S!N04592!Q1!5!@ee174tutorial.handset(sch_1):ins1307@ee174tutorial.\tps1120_0.normal\(chips)!TPS1120_0_SOJ50_8_WB150_L150_TPS1120!!!F27!!!!!!!!!!
+S!N_TXON!Q1!4!@ee174tutorial.handset(sch_1):ins1307@ee174tutorial.\tps1120_0.normal\(chips)!TPS1120_0_SOJ50_8_WB150_L150_TPS1120!!!F27!!!!!!!!!!
+S!+4.5V!Q1!3!@ee174tutorial.handset(sch_1):ins1307@ee174tutorial.\tps1120_0.normal\(chips)!TPS1120_0_SOJ50_8_WB150_L150_TPS1120!!!F27!!!!!!!!!!
+S!N12979!R1!1!@ee174tutorial.handset(sch_1):ins1014@ee174tutorial.\r.normal\(chips)!R_SMR0805_1M!!!F26!!!!!!!!!!
+S!N13005!R1!2!@ee174tutorial.handset(sch_1):ins1014@ee174tutorial.\r.normal\(chips)!R_SMR0805_1M!!!F26!!!!!!!!!!
+S!GND!R10!1!@ee174tutorial.handset(sch_1):ins217@ee174tutorial.\r.normal\(chips)!R_SMR0805_1K!!!F25!!!!!!!!!!
+S!N02140!R10!2!@ee174tutorial.handset(sch_1):ins217@ee174tutorial.\r.normal\(chips)!R_SMR0805_1K!!!F25!!!!!!!!!!
+S!N04618!R11!1!@ee174tutorial.handset(sch_1):ins1362@ee174tutorial.\r.normal\(chips)!R_SMR0805_1K!!!F24!!!!!!!!!!
+S!GND!R11!2!@ee174tutorial.handset(sch_1):ins1362@ee174tutorial.\r.normal\(chips)!R_SMR0805_1K!!!F24!!!!!!!!!!
+S!N02223!R2!1!@ee174tutorial.handset(sch_1):ins410@ee174tutorial.\r.normal\(chips)!R_SMR0805_4.7K!!!F23!!!!!!!!!!
+S!N02238!R2!2!@ee174tutorial.handset(sch_1):ins410@ee174tutorial.\r.normal\(chips)!R_SMR0805_4.7K!!!F23!!!!!!!!!!
+S!N02333!R3!1!@ee174tutorial.handset(sch_1):ins426@ee174tutorial.\r.normal\(chips)!R_SMR0805_470!!!F22!!!!!!!!!!
+S!N02340!R3!2!@ee174tutorial.handset(sch_1):ins426@ee174tutorial.\r.normal\(chips)!R_SMR0805_470!!!F22!!!!!!!!!!
+S!N02267!R4!1!@ee174tutorial.handset(sch_1):ins394@ee174tutorial.\r.normal\(chips)!R_SMR0805_120K!!!F21!!!!!!!!!!
+S!N02223!R4!2!@ee174tutorial.handset(sch_1):ins394@ee174tutorial.\r.normal\(chips)!R_SMR0805_120K!!!F21!!!!!!!!!!
+S!GND!R5!1!@ee174tutorial.handset(sch_1):ins201@ee174tutorial.\r.normal\(chips)!R_SMR0805_624!!!F20!!!!!!!!!!
+S!N01511!R5!2!@ee174tutorial.handset(sch_1):ins201@ee174tutorial.\r.normal\(chips)!R_SMR0805_624!!!F20!!!!!!!!!!
+S!N01511!R6!1!@ee174tutorial.handset(sch_1):ins185@ee174tutorial.\r.normal\(chips)!R_SMR0805_240!!!F19!!!!!!!!!!
+S!+4.5V!R6!2!@ee174tutorial.handset(sch_1):ins185@ee174tutorial.\r.normal\(chips)!R_SMR0805_240!!!F19!!!!!!!!!!
+S!N06014!R7!1!@ee174tutorial.handset(sch_1):ins1169@ee174tutorial.\r.normal\(chips)!R_SMR0805_47K!!!F18!!!!!!!!!!
+S!N04592!R7!2!@ee174tutorial.handset(sch_1):ins1169@ee174tutorial.\r.normal\(chips)!R_SMR0805_47K!!!F18!!!!!!!!!!
+S!N06558!R8!1!@ee174tutorial.handset(sch_1):ins1185@ee174tutorial.\r.normal\(chips)!R_SMR0805_47K!!!F17!!!!!!!!!!
+S!N04592!R8!2!@ee174tutorial.handset(sch_1):ins1185@ee174tutorial.\r.normal\(chips)!R_SMR0805_47K!!!F17!!!!!!!!!!
+S!N06236!R9!1!@ee174tutorial.handset(sch_1):ins1153@ee174tutorial.\r.normal\(chips)!R_SMR0805_47K!!!F16!!!!!!!!!!
+S!N04592!R9!2!@ee174tutorial.handset(sch_1):ins1153@ee174tutorial.\r.normal\(chips)!R_SMR0805_47K!!!F16!!!!!!!!!!
+S!GND!SW1!1!@ee174tutorial.handset(sch_1):ins993@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F15!!!!!!!!!!
+S!S1!SW1!2!@ee174tutorial.handset(sch_1):ins993@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F15!!!!!!!!!!
+S!GND!SW2!1!@ee174tutorial.handset(sch_1):ins981@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F14!!!!!!!!!!
+S!S2!SW2!2!@ee174tutorial.handset(sch_1):ins981@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F14!!!!!!!!!!
+S!GND!SW3!1!@ee174tutorial.handset(sch_1):ins969@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F13!!!!!!!!!!
+S!S3!SW3!2!@ee174tutorial.handset(sch_1):ins969@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F13!!!!!!!!!!
+S!GND!SW4!1!@ee174tutorial.handset(sch_1):ins957@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F12!!!!!!!!!!
+S!S4!SW4!2!@ee174tutorial.handset(sch_1):ins957@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F12!!!!!!!!!!
+S!GND!SW5!1!@ee174tutorial.handset(sch_1):ins945@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F11!!!!!!!!!!
+S!S5!SW5!2!@ee174tutorial.handset(sch_1):ins945@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F11!!!!!!!!!!
+S!GND!SW6!1!@ee174tutorial.handset(sch_1):ins933@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F10!!!!!!!!!!
+S!S6!SW6!2!@ee174tutorial.handset(sch_1):ins933@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F10!!!!!!!!!!
+S!GND!SW7!1!@ee174tutorial.handset(sch_1):ins921@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F9!!!!!!!!!!
+S!S7!SW7!2!@ee174tutorial.handset(sch_1):ins921@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F9!!!!!!!!!!
+S!GND!SW8!1!@ee174tutorial.handset(sch_1):ins909@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F8!!!!!!!!!!
+S!S8!SW8!2!@ee174tutorial.handset(sch_1):ins909@ee174tutorial.\sw pushbutton.normal\(chips)!SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON!!!F8!!!!!!!!!!
+S!N01430!SW9!1!@ee174tutorial.handset(sch_1):ins244@ee174tutorial.\sw_sl_spdt.normal\(chips)!SW_SL_SPDT_SPDT_EG1206_SW_SL_SPDT!!!F7!!!!!!!!!!
+S!N01437!SW9!2!@ee174tutorial.handset(sch_1):ins244@ee174tutorial.\sw_sl_spdt.normal\(chips)!SW_SL_SPDT_SPDT_EG1206_SW_SL_SPDT!!!F7!!!!!!!!!!
+S!N01437!SW9!3!@ee174tutorial.handset(sch_1):ins244@ee174tutorial.\sw_sl_spdt.normal\(chips)!SW_SL_SPDT_SPDT_EG1206_SW_SL_SPDT!!!F7!!!!!!!!!!
+S!N07160!U1!10!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!ADDR0!U1!1!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!ADDR1!U1!2!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!ADDR2!U1!3!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!ADDR3!U1!4!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!ADDR4!U1!5!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!ADDR5!U1!6!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!ADDR6!U1!7!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!ADDR7!U1!8!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!N07271!U1!11!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!N07275!U1!12!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!N07279!U1!13!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!DATA!U1!17!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!GND!U1!9!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!N12979!U1!15!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!N13005!U1!16!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!3HZ_CLK!U1!14!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!+4.5V!U1!18!@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)!HT12E_0_DIP100_18_W300_L950_HT12E!!!F6!!!!!!!!!!
+S!+4.5V!U2!20!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!N_TXON!U2!15!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!!U2!14!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!!U2!13!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!N07160!U2!19!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!N07271!U2!18!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!N07275!U2!17!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!N07279!U2!16!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!CLK_ENABLE!U2!12!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!GND!U2!10!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!S1!U2!1!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!!U2!11!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!S2!U2!2!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!S3!U2!3!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!S4!U2!4!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!S5!U2!5!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!S6!U2!6!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!S7!U2!7!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!S8!U2!8!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!!U2!9!@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)!ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL!!!F5!!!!!!!!!!
+S!+4.5V!U3!14!@ee174tutorial.handset(sch_1):ins18447@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F4!!!!!!!!!!
+S!+4.5V!U3!14!@ee174tutorial.handset(sch_1):ins498@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F3!!!!!!!!!!
+S!+4.5V!U3!14!@ee174tutorial.handset(sch_1):ins539@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F2!!!!!!!!!!
+S!+4.5V!U3!14!@ee174tutorial.handset(sch_1):ins580@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F1!!!!!!!!!!
+S!N02267!U3!1!@ee174tutorial.handset(sch_1):ins18447@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F4!!!!!!!!!!
+S!N02340!U3!2!@ee174tutorial.handset(sch_1):ins18447@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F4!!!!!!!!!!
+S!GND!U3!7!@ee174tutorial.handset(sch_1):ins18447@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F4!!!!!!!!!!
+S!GND!U3!7!@ee174tutorial.handset(sch_1):ins498@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F3!!!!!!!!!!
+S!GND!U3!7!@ee174tutorial.handset(sch_1):ins539@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F2!!!!!!!!!!
+S!GND!U3!7!@ee174tutorial.handset(sch_1):ins580@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F1!!!!!!!!!!
+S!3HZ_CLK!U3!3!@ee174tutorial.handset(sch_1):ins18447@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F4!!!!!!!!!!
+S!CLK_ENABLE!U3!4!@ee174tutorial.handset(sch_1):ins498@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F3!!!!!!!!!!
+S!N02238!U3!5!@ee174tutorial.handset(sch_1):ins498@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F3!!!!!!!!!!
+S!N02267!U3!6!@ee174tutorial.handset(sch_1):ins498@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F3!!!!!!!!!!
+S!CLK_ENABLE!U3!9!@ee174tutorial.handset(sch_1):ins539@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F2!!!!!!!!!!
+S!N02267!U3!10!@ee174tutorial.handset(sch_1):ins539@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F2!!!!!!!!!!
+S!N02216!U3!8!@ee174tutorial.handset(sch_1):ins539@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F2!!!!!!!!!!
+S!N02267!U3!12!@ee174tutorial.handset(sch_1):ins580@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F1!!!!!!!!!!
+S!N02267!U3!13!@ee174tutorial.handset(sch_1):ins580@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F1!!!!!!!!!!
+S!N02333!U3!11!@ee174tutorial.handset(sch_1):ins580@ee174tutorial.\74hc00_2.normal\(chips)!74HC00_2_DIP100_14_W300_L700_74HC00!!!F1!!!!!!!!!!
+S!N01511!U4!1!@ee174tutorial.handset(sch_1):ins112@ee174tutorial.\lm317a/sot223_2.normal\(chips)!LM317A/SOT223_2_SMSOT223_1234_LM317A/SOT223!!!F0!!!!!!!!!!
+S!N01449!U4!3!@ee174tutorial.handset(sch_1):ins112@ee174tutorial.\lm317a/sot223_2.normal\(chips)!LM317A/SOT223_2_SMSOT223_1234_LM317A/SOT223!!!F0!!!!!!!!!!
+S!+4.5V!U4!2!@ee174tutorial.handset(sch_1):ins112@ee174tutorial.\lm317a/sot223_2.normal\(chips)!LM317A/SOT223_2_SMSOT223_1234_LM317A/SOT223!!!F0!!!!!!!!!!
+S!+4.5V!U4!4!@ee174tutorial.handset(sch_1):ins112@ee174tutorial.\lm317a/sot223_2.normal\(chips)!LM317A/SOT223_2_SMSOT223_1234_LM317A/SOT223!!!F0!!!!!!!!!!

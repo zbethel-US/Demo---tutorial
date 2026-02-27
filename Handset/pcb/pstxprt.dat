@@ -1,0 +1,448 @@
+FILE_TYPE = EXPANDEDPARTLIST;
+{ Using PSTWRITER 17.4.0 d001Feb-28-2023 at 00:56:12 }
+DIRECTIVES
+ PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
+ ROOT_DRAWING='EE174TUTORIAL';
+ POST_TIME='Dec  6 2020 14:07:58';
+ SOURCE_TOOL='CAPTURE_WRITER';
+END_DIRECTIVES;
+
+PART_NAME
+ C1 'C NP_SMC0805_0.1 UF':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1039@EE174TUTORIAL.C NP.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1039@ee174tutorial.\c np.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1039@ee174tutorial.\c np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C2 'C NP_SMC0805_0.1UF':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS337@EE174TUTORIAL.C NP.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins337@ee174tutorial.\c np.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins337@ee174tutorial.\c np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C3 'C NP_SMC0805_0.1UF':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS353@EE174TUTORIAL.C NP.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins353@ee174tutorial.\c np.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins353@ee174tutorial.\c np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C4 'C NP_SMC0805_0.1UF':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS287@EE174TUTORIAL.C NP.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins287@ee174tutorial.\c np.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins287@ee174tutorial.\c np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C5 'C NP_SMC0805_0.1UF':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS271@EE174TUTORIAL.C NP.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins271@ee174tutorial.\c np.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins271@ee174tutorial.\c np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C6 'C NP_SMC0805_10NF':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1412@EE174TUTORIAL.C NP.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1412@ee174tutorial.\c np.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1412@ee174tutorial.\c np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C7 'C NP_SMC0805_0.1NF':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS369@EE174TUTORIAL.C NP.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins369@ee174tutorial.\c np.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins369@ee174tutorial.\c np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ D1 'DIODE SCHOTTKY_AX400_35D_1N5818':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS141@EE174TUTORIAL.DIODE SCHOTTKY.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins141@ee174tutorial.\diode schottky.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins141@ee174tutorial.\diode schottky.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ D2 'LED_SMD_0805_21_GREEN':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS312@EE174TUTORIAL.LED.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins312@ee174tutorial.\led.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins312@ee174tutorial.\led.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ D3 'LED_SMD_0805_21_RED':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1387@EE174TUTORIAL.LED.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1387@ee174tutorial.\led.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1387@ee174tutorial.\led.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J1 'JUMPER8_BCON_8X2V_100S_1SQ_42D_JUMPER8':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS858@EE174TUTORIAL.JUMPER8.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins858@ee174tutorial.\jumper8.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins858@ee174tutorial.\jumper8.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J2 '10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1080@EE174TUTORIAL.10PIN 1ROW HEADER.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1080@ee174tutorial.\10pin 1row header.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1080@ee174tutorial.\10pin 1row header.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J3 '2PIN HEADER_BCON_2X1V_100S_1SQ_42D_2PIN HEADER':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS164@EE174TUTORIAL.2PIN HEADER.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins164@ee174tutorial.\2pin header.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins164@ee174tutorial.\2pin header.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J4 '10PIN 1ROW HEADER_BCON_10X1V_100S_1SQ_42D_10PIN 1ROW HEADER':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1112@EE174TUTORIAL.10PIN 1ROW HEADER.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1112@ee174tutorial.\10pin 1row header.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1112@ee174tutorial.\10pin 1row header.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J5 'JUMPER3_BCON_3X2V_100S_42D_JUMPER3':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1218@EE174TUTORIAL.JUMPER3.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1218@ee174tutorial.\jumper3.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1218@ee174tutorial.\jumper3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J6 '2PIN HEADER_BCON_2X1V_100S_1SQ_42D_2PIN HEADER':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1249@EE174TUTORIAL.2PIN HEADER.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1249@ee174tutorial.\2pin header.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1249@ee174tutorial.\2pin header.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ Q1 'TPS1120_0_SOJ50_8_WB150_L150_TPS1120':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1274@EE174TUTORIAL.TPS1120_0.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1274@ee174tutorial.\tps1120_0.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1274@ee174tutorial.\tps1120_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='-1';
+
+SECTION_NUMBER 2
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1307@EE174TUTORIAL.TPS1120_0.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1307@ee174tutorial.\tps1120_0.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1307@ee174tutorial.\tps1120_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='-2';
+
+PART_NAME
+ R1 'R_SMR0805_1M':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1014@EE174TUTORIAL.R.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1014@ee174tutorial.\r.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1014@ee174tutorial.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R10 'R_SMR0805_1K':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS217@EE174TUTORIAL.R.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins217@ee174tutorial.\r.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins217@ee174tutorial.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R11 'R_SMR0805_1K':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1362@EE174TUTORIAL.R.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1362@ee174tutorial.\r.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1362@ee174tutorial.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R2 'R_SMR0805_4.7K':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS410@EE174TUTORIAL.R.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins410@ee174tutorial.\r.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins410@ee174tutorial.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R3 'R_SMR0805_470':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS426@EE174TUTORIAL.R.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins426@ee174tutorial.\r.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins426@ee174tutorial.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R4 'R_SMR0805_120K':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS394@EE174TUTORIAL.R.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins394@ee174tutorial.\r.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins394@ee174tutorial.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R5 'R_SMR0805_624':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS201@EE174TUTORIAL.R.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins201@ee174tutorial.\r.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins201@ee174tutorial.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R6 'R_SMR0805_240':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS185@EE174TUTORIAL.R.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins185@ee174tutorial.\r.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins185@ee174tutorial.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R7 'R_SMR0805_47K':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1169@EE174TUTORIAL.R.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1169@ee174tutorial.\r.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1169@ee174tutorial.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R8 'R_SMR0805_47K':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1185@EE174TUTORIAL.R.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1185@ee174tutorial.\r.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1185@ee174tutorial.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R9 'R_SMR0805_47K':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS1153@EE174TUTORIAL.R.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins1153@ee174tutorial.\r.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins1153@ee174tutorial.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ SW1 'SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS993@EE174TUTORIAL.SW PUSHBUTTON.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins993@ee174tutorial.\sw pushbutton.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins993@ee174tutorial.\sw pushbutton.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ SW2 'SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS981@EE174TUTORIAL.SW PUSHBUTTON.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins981@ee174tutorial.\sw pushbutton.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins981@ee174tutorial.\sw pushbutton.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ SW3 'SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS969@EE174TUTORIAL.SW PUSHBUTTON.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins969@ee174tutorial.\sw pushbutton.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins969@ee174tutorial.\sw pushbutton.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ SW4 'SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS957@EE174TUTORIAL.SW PUSHBUTTON.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins957@ee174tutorial.\sw pushbutton.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins957@ee174tutorial.\sw pushbutton.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ SW5 'SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS945@EE174TUTORIAL.SW PUSHBUTTON.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins945@ee174tutorial.\sw pushbutton.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins945@ee174tutorial.\sw pushbutton.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ SW6 'SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS933@EE174TUTORIAL.SW PUSHBUTTON.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins933@ee174tutorial.\sw pushbutton.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins933@ee174tutorial.\sw pushbutton.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ SW7 'SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS921@EE174TUTORIAL.SW PUSHBUTTON.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins921@ee174tutorial.\sw pushbutton.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins921@ee174tutorial.\sw pushbutton.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ SW8 'SW PUSHBUTTON_B3F-1000_38D_SW PUSHBUTTON':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS909@EE174TUTORIAL.SW PUSHBUTTON.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins909@ee174tutorial.\sw pushbutton.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins909@ee174tutorial.\sw pushbutton.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ SW9 'SW_SL_SPDT_SPDT_EG1206_SW_SL_SPDT':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS244@EE174TUTORIAL.SW_SL_SPDT.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins244@ee174tutorial.\sw_sl_spdt.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins244@ee174tutorial.\sw_sl_spdt.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U1 'HT12E_0_DIP100_18_W300_L950_HT12E':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS765@EE174TUTORIAL.HT12E_0.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins765@ee174tutorial.\ht12e_0.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins765@ee174tutorial.\ht12e_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U2 'ATF16V8BQL_2_DIP100_20_W300_L975_AATF16V8BQL':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS666@EE174TUTORIAL.ATF16V8BQL_2.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins666@ee174tutorial.\atf16v8bql_2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U3 '74HC00_2_DIP100_14_W300_L700_74HC00':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS18447@EE174TUTORIAL.74HC00_2.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins18447@ee174tutorial.\74hc00_2.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins18447@ee174tutorial.\74hc00_2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='A';
+
+SECTION_NUMBER 2
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS498@EE174TUTORIAL.74HC00_2.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins498@ee174tutorial.\74hc00_2.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins498@ee174tutorial.\74hc00_2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='B';
+
+SECTION_NUMBER 3
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS539@EE174TUTORIAL.74HC00_2.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins539@ee174tutorial.\74hc00_2.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins539@ee174tutorial.\74hc00_2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='C';
+
+SECTION_NUMBER 4
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS580@EE174TUTORIAL.74HC00_2.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins580@ee174tutorial.\74hc00_2.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins580@ee174tutorial.\74hc00_2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='D';
+
+PART_NAME
+ U4 'LM317A/SOT223_2_SMSOT223_1234_LM317A/SOT223':;
+
+SECTION_NUMBER 1
+ '@EE174TUTORIAL.HANDSET(SCH_1):INS112@EE174TUTORIAL.LM317A/SOT223_2.NORMAL(CHIPS)':
+ C_PATH='@ee174tutorial.handset(sch_1):ins112@ee174tutorial.\lm317a/sot223_2.normal\(chips)',
+ P_PATH='@ee174tutorial.handset(sch_1):page1_ins112@ee174tutorial.\lm317a/sot223_2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+END.

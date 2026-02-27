@@ -1,0 +1,556 @@
+\t (00:01:05) allegro 17.4 S013 Windows SPB 64-bit Edition
+\t (00:01:05)     Journal start - Tue Mar 21 17:11:16 2023
+\t (00:01:05)         Host=DESKTOP-3FOQ81C User=Zack Pid=24380 CPUs=12
+\t (00:01:05) CmdLine= C:\Cadence\SPB_17.4\tools\bin\allegro.exe
+\t (00:01:05) 
+\d (00:01:05) Design opened: C:/Users/Zack/Tutorial/Handset/pcb/ee174tutorial.brd
+\i (00:01:05) generaledit 
+\i (00:01:07) zoom fit 
+\t (00:01:07) Grids are drawn 80.0, 80.0 apart for enhanced viewing.
+\i (00:01:07) trapsize 648
+\i (00:01:09) zoom in 1 
+\i (00:01:09) setwindow pcb
+\i (00:01:09) zoom in 1716.6 2604.9
+\t (00:01:09) Grids are drawn 40.0, 40.0 apart for enhanced viewing.
+\i (00:01:09) trapsize 324
+\i (00:01:09) zoom in 1 
+\i (00:01:09) setwindow pcb
+\i (00:01:09) zoom in 1716.6 2604.9
+\t (00:01:09) Grids are drawn 20.0, 20.0 apart for enhanced viewing.
+\i (00:01:09) trapsize 162
+\i (00:01:09) zoom in 1 
+\i (00:01:09) setwindow pcb
+\i (00:01:09) zoom in 1716.6 2605.0
+\i (00:01:09) trapsize 81
+\i (00:01:09) zoom in 1 
+\i (00:01:09) setwindow pcb
+\i (00:01:09) zoom in 1716.6 2605.0
+\i (00:01:09) trapsize 40
+\i (00:01:09) zoom in 1 
+\i (00:01:09) setwindow pcb
+\i (00:01:09) zoom in 1716.6 2605.0
+\i (00:01:09) trapsize 20
+\i (00:01:09) zoom in 1 
+\i (00:01:09) setwindow pcb
+\i (00:01:09) zoom in 1716.7 2605.0
+\i (00:01:09) trapsize 10
+\i (00:01:10) zoom out 1 
+\i (00:01:10) setwindow pcb
+\i (00:01:10) zoom out 1716.7 2605.0
+\i (00:01:10) trapsize 20
+\i (00:01:10) zoom out 1 
+\i (00:01:10) setwindow pcb
+\i (00:01:10) zoom out 1716.7 2605.0
+\i (00:01:10) trapsize 41
+\i (00:01:12) zoom out 1 
+\i (00:01:12) setwindow pcb
+\i (00:01:12) zoom out 1694.1 2613.2
+\i (00:01:12) trapsize 81
+\i (00:01:12) zoom out 1 
+\i (00:01:12) setwindow pcb
+\i (00:01:12) zoom out 1694.0 2613.2
+\i (00:01:12) trapsize 162
+\i (00:01:12) zoom out 1 
+\i (00:01:12) setwindow pcb
+\i (00:01:12) zoom out 1694.1 2613.2
+\t (00:01:12) Grids are drawn 40.0, 40.0 apart for enhanced viewing.
+\i (00:01:12) trapsize 324
+\i (00:01:13) zoom in 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom in 1694.0 2613.1
+\t (00:01:13) Grids are drawn 20.0, 20.0 apart for enhanced viewing.
+\i (00:01:13) trapsize 162
+\i (00:01:13) zoom in 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom in 1694.1 2613.2
+\i (00:01:13) trapsize 81
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 1694.1 2613.2
+\i (00:01:13) trapsize 162
+\i (00:01:13) zoom in 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom in 1694.2 2613.2
+\i (00:01:13) trapsize 81
+\i (00:01:13) zoom in 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom in 1694.2 2613.2
+\i (00:01:13) trapsize 41
+\i (00:01:13) zoom in 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom in 1694.3 2613.2
+\i (00:01:13) trapsize 20
+\i (00:01:13) zoom in 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom in 1694.3 2613.2
+\i (00:01:13) trapsize 10
+\i (00:01:13) zoom in 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom in 1694.3 2613.2
+\i (00:01:13) trapsize 5
+\i (00:01:13) zoom in 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom in 1694.3 2613.3
+\i (00:01:13) trapsize 3
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 1694.4 2613.3
+\i (00:01:13) trapsize 5
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 1694.3 2613.3
+\i (00:01:13) trapsize 10
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 1694.3 2613.2
+\i (00:01:13) trapsize 20
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 1694.4 2613.3
+\i (00:01:13) trapsize 41
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 1694.4 2613.3
+\i (00:01:13) trapsize 81
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 1694.3 2613.3
+\i (00:01:13) trapsize 162
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 1694.4 2613.3
+\t (00:01:13) Grids are drawn 40.0, 40.0 apart for enhanced viewing.
+\i (00:01:13) trapsize 324
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 1694.3 2613.2
+\t (00:01:13) Grids are drawn 80.0, 80.0 apart for enhanced viewing.
+\i (00:01:13) trapsize 648
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 1694.3 2613.3
+\t (00:01:13) Grids are drawn 160.0, 160.0 apart for enhanced viewing.
+\i (00:01:13) trapsize 1296
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 10719.0 3574.2
+\i (00:01:13) trapsize 1805
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 18059.4 5760.1
+\i (00:01:13) trapsize 1805
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 18059.4 5760.1
+\i (00:01:13) trapsize 1805
+\i (00:01:13) zoom out 1 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) zoom out 18059.4 5760.1
+\i (00:01:13) trapsize 1805
+\i (00:01:50) zoom fit 
+\t (00:01:50) Grids are drawn 80.0, 80.0 apart for enhanced viewing.
+\i (00:01:50) trapsize 648
+\i (00:06:51) QtSignal ColorVisibilityPane CVPViewDropdown CurrentIndexChanged "File: all_layers"
+\i (00:06:51) color -globvis off 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/NCROUTE_PATH' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/ASSEMBLY_TOP' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/CUT_MARKS' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/ASSEMBLY_BOTTOM' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/WB_GUIDE_LINE' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/OFF_GRID_AREA' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/SOLDERMASK_BOTTOM' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/SOLDERMASK_TOP' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/ASSEMBLY_DETAIL' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/SILKSCREEN_BOTTOM' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/SILKSCREEN_TOP' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/SWITCH_AREA_BOTTOM' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/SWITCH_AREA_TOP' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/BOTH_ROOMS' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/BOTTOM_ROOM' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/TOP_ROOM' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/PLACE_GRID_BOTTOM' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/PLACE_GRID_TOP' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/DIMENSION' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/TOOLING_CORNERS' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/ASSEMBLY_NOTES' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/PLATING_BAR' 
+\i (00:06:51) color -vis 'BOARD GEOMETRY/OUTLINE' 
+\i (00:06:51) color -vis 'COMPONENT VALUE/DISPLAY_BOTTOM' 
+\i (00:06:51) color -vis 'COMPONENT VALUE/DISPLAY_TOP' 
+\i (00:06:51) color -vis 'COMPONENT VALUE/SILKSCREEN_BOTTOM' 
+\i (00:06:51) color -vis 'COMPONENT VALUE/SILKSCREEN_TOP' 
+\i (00:06:51) color -vis 'COMPONENT VALUE/ASSEMBLY_BOTTOM' 
+\i (00:06:51) color -vis 'COMPONENT VALUE/ASSEMBLY_TOP' 
+\i (00:06:51) color -vis 'DEVICE TYPE/DISPLAY_BOTTOM' 
+\i (00:06:51) color -vis 'DEVICE TYPE/DISPLAY_TOP' 
+\i (00:06:51) color -vis 'DEVICE TYPE/SILKSCREEN_BOTTOM' 
+\i (00:06:51) color -vis 'DEVICE TYPE/SILKSCREEN_TOP' 
+\i (00:06:51) color -vis 'DEVICE TYPE/ASSEMBLY_BOTTOM' 
+\i (00:06:51) color -vis 'DEVICE TYPE/ASSEMBLY_TOP' 
+\i (00:06:51) color -vis 'DRAWING FORMAT/REVISION_DATA' 
+\i (00:06:51) color -vis 'DRAWING FORMAT/REVISION_BLOCK' 
+\i (00:06:51) color -vis 'DRAWING FORMAT/TITLE_DATA' 
+\i (00:06:51) color -vis 'DRAWING FORMAT/TITLE_BLOCK' 
+\i (00:06:51) color -vis 'DRAWING FORMAT/OUTLINE' 
+\i (00:06:51) color -vis 'DRC ERROR CLASS/TOP' 
+\i (00:06:51) color -vis 'DRC ERROR CLASS/BOTTOM' 
+\i (00:06:51) color -vis 'DRC ERROR CLASS/SOLDERMASK_BOTTOM' 
+\i (00:06:51) color -vis 'DRC ERROR CLASS/SOLDERMASK_TOP' 
+\i (00:06:51) color -vis 'DRC ERROR CLASS/PACKAGE_BOTTOM' 
+\i (00:06:51) color -vis 'DRC ERROR CLASS/PACKAGE_TOP' 
+\i (00:06:51) color -vis 'DRC ERROR CLASS/ALL' 
+\i (00:06:51) color -vis ETCH/TOP 
+\i (00:06:51) color -vis ETCH/BOTTOM 
+\i (00:06:51) color -vis MANUFACTURING/NCLEGEND-1-2 
+\i (00:06:51) color -vis MANUFACTURING/MARKUP 
+\i (00:06:51) color -vis MANUFACTURING/NO_PROBE_BOTTOM 
+\i (00:06:51) color -vis MANUFACTURING/NO_PROBE_TOP 
+\i (00:06:51) color -vis MANUFACTURING/AUTOSILK_BOTTOM 
+\i (00:06:51) color -vis MANUFACTURING/AUTOSILK_TOP 
+\i (00:06:51) color -vis MANUFACTURING/PROBE_BOTTOM 
+\i (00:06:51) color -vis MANUFACTURING/PROBE_TOP 
+\i (00:06:51) color -vis MANUFACTURING/NCDRILL_FIGURE 
+\i (00:06:51) color -vis MANUFACTURING/NCDRILL_LEGEND 
+\i (00:06:51) color -vis MANUFACTURING/NO_GLOSS_INTERNAL 
+\i (00:06:51) color -vis MANUFACTURING/NO_GLOSS_BOTTOM 
+\i (00:06:51) color -vis MANUFACTURING/NO_GLOSS_TOP 
+\i (00:06:51) color -vis MANUFACTURING/NO_GLOSS_ALL 
+\i (00:06:51) color -vis MANUFACTURING/PHOTOPLOT_OUTLINE 
+\i (00:06:51) color -vis ANALYSIS/PCB_TEMPERATURE 
+\i (00:06:51) color -vis ANALYSIS/HIGH_ISOCONTOUR 
+\i (00:06:51) color -vis ANALYSIS/MEDIUM3_ISOCONTOUR 
+\i (00:06:51) color -vis ANALYSIS/MEDIUM2_ISOCONTOUR 
+\i (00:06:51) color -vis ANALYSIS/MEDIUM1_ISOCONTOUR 
+\i (00:06:51) color -vis ANALYSIS/LOW_ISOCONTOUR 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/PASTEMASK_BOTTOM' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/PASTEMASK_TOP' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/DFA_BOUND_BOTTOM' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/DFA_BOUND_TOP' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/MODULES' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/DISPLAY_BOTTOM' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/DISPLAY_TOP' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/SOLDERMASK_BOTTOM' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/SOLDERMASK_TOP' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/BODY_CENTER' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/SILKSCREEN_BOTTOM' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/SILKSCREEN_TOP' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/PAD_STACK_NAME' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/PIN_NUMBER' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/PLACE_BOUND_BOTTOM' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/PLACE_BOUND_TOP' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/ASSEMBLY_BOTTOM' 
+\i (00:06:51) color -vis 'PACKAGE GEOMETRY/ASSEMBLY_TOP' 
+\i (00:06:51) color -vis 'PACKAGE KEEPIN/ALL' 
+\i (00:06:51) color -vis 'PACKAGE KEEPOUT/BOTTOM' 
+\i (00:06:51) color -vis 'PACKAGE KEEPOUT/TOP' 
+\i (00:06:51) color -vis 'PACKAGE KEEPOUT/ALL' 
+\i (00:06:51) color -vis PIN/TOP 
+\i (00:06:51) color -vis PIN/BOTTOM 
+\i (00:06:51) color -vis PIN/FILMMASKBOTTOM 
+\i (00:06:51) color -vis PIN/FILMMASKTOP 
+\i (00:06:51) color -vis PIN/PASTEMASK_BOTTOM 
+\i (00:06:51) color -vis PIN/PASTEMASK_TOP 
+\i (00:06:51) color -vis PIN/SOLDERMASK_BOTTOM 
+\i (00:06:51) color -vis PIN/SOLDERMASK_TOP 
+\i (00:06:51) color -vis 'REF DES/DISPLAY_BOTTOM' 
+\i (00:06:51) color -vis 'REF DES/DISPLAY_TOP' 
+\i (00:06:51) color -vis 'REF DES/SILKSCREEN_BOTTOM' 
+\i (00:06:51) color -vis 'REF DES/SILKSCREEN_TOP' 
+\i (00:06:51) color -vis 'REF DES/ASSEMBLY_BOTTOM' 
+\i (00:06:51) color -vis 'REF DES/ASSEMBLY_TOP' 
+\i (00:06:51) color -vis 'ROUTE KEEPIN/ALL' 
+\i (00:06:51) color -vis 'ROUTE KEEPOUT/TOP' 
+\i (00:06:51) color -vis 'ROUTE KEEPOUT/BOTTOM' 
+\i (00:06:51) color -vis 'ROUTE KEEPOUT/ALL' 
+\i (00:06:51) color -vis TOLERANCE/DISPLAY_BOTTOM 
+\i (00:06:51) color -vis TOLERANCE/DISPLAY_TOP 
+\i (00:06:51) color -vis TOLERANCE/SILKSCREEN_BOTTOM 
+\i (00:06:51) color -vis TOLERANCE/SILKSCREEN_TOP 
+\i (00:06:51) color -vis TOLERANCE/ASSEMBLY_BOTTOM 
+\i (00:06:51) color -vis TOLERANCE/ASSEMBLY_TOP 
+\i (00:06:51) color -vis 'USER PART NUMBER/DISPLAY_BOTTOM' 
+\i (00:06:51) color -vis 'USER PART NUMBER/DISPLAY_TOP' 
+\i (00:06:51) color -vis 'USER PART NUMBER/SILKSCREEN_BOTTOM' 
+\i (00:06:51) color -vis 'USER PART NUMBER/SILKSCREEN_TOP' 
+\i (00:06:51) color -vis 'USER PART NUMBER/ASSEMBLY_BOTTOM' 
+\i (00:06:51) color -vis 'USER PART NUMBER/ASSEMBLY_TOP' 
+\i (00:06:51) color -vis 'VIA CLASS/TOP' 
+\i (00:06:51) color -vis 'VIA CLASS/BOTTOM' 
+\i (00:06:51) color -vis 'VIA CLASS/FILMMASKBOTTOM' 
+\i (00:06:51) color -vis 'VIA CLASS/FILMMASKTOP' 
+\i (00:06:51) color -vis 'VIA CLASS/PASTEMASK_BOTTOM' 
+\i (00:06:51) color -vis 'VIA CLASS/PASTEMASK_TOP' 
+\i (00:06:51) color -vis 'VIA CLASS/SOLDERMASK_BOTTOM' 
+\i (00:06:51) color -vis 'VIA CLASS/SOLDERMASK_TOP' 
+\i (00:06:51) color -vis 'VIA KEEPOUT/TOP' 
+\i (00:06:51) color -vis 'VIA KEEPOUT/BOTTOM' 
+\i (00:06:51) color -vis 'VIA KEEPOUT/ALL' 
+\i (00:06:51) color -vis 'ANTI ETCH/TOP' 
+\i (00:06:51) color -vis 'ANTI ETCH/BOTTOM' 
+\i (00:06:51) color -vis 'ANTI ETCH/ALL' 
+\i (00:06:51) color -vis BOUNDARY/TOP 
+\i (00:06:51) color -vis BOUNDARY/BOTTOM 
+\i (00:06:51) color -vis BOUNDARY/ALL 
+\i (00:06:51) color -vis 'CONSTRAINT REGION/TOP' 
+\i (00:06:51) color -vis 'CONSTRAINT REGION/BOTTOM' 
+\i (00:06:51) color -vis 'CONSTRAINT REGION/INNER_PLANE_LAYERS' 
+\i (00:06:51) color -vis 'CONSTRAINT REGION/INNER_SIGNAL_LAYERS' 
+\i (00:06:51) color -vis 'CONSTRAINT REGION/OUTER_LAYERS' 
+\i (00:06:51) color -vis 'CONSTRAINT REGION/ALL' 
+\i (00:06:51) trapsize 648
+\i (00:06:51) QtSignal ColorVisibilityPane CVPViewDropdown activated "File: all_layers"
+\i (00:06:51) generaledit 
+\i (00:08:40) zoom out 1 
+\i (00:08:40) setwindow pcb
+\i (00:08:40) zoom out -965.2 4094.7
+\t (00:08:40) Grids are drawn 160.0, 160.0 apart for enhanced viewing.
+\i (00:08:40) trapsize 1296
+\i (00:08:40) zoom out 1 
+\i (00:08:40) setwindow pcb
+\i (00:08:40) zoom out 6069.6 6291.5
+\i (00:08:40) trapsize 1805
+\i (00:08:40) zoom out 1 
+\i (00:08:40) setwindow pcb
+\i (00:08:40) zoom out 11598.7 9549.9
+\i (00:08:41) trapsize 1805
+\i (00:08:41) zoom out 1 
+\i (00:08:41) setwindow pcb
+\i (00:08:41) zoom out 13295.1 9044.6
+\i (00:08:41) trapsize 1805
+\i (00:08:41) zoom out 1 
+\i (00:08:41) setwindow pcb
+\i (00:08:41) zoom out 16182.6 9044.6
+\i (00:08:41) trapsize 1805
+\i (00:08:41) zoom out 1 
+\i (00:08:41) setwindow pcb
+\i (00:08:41) zoom out 16182.6 9044.6
+\i (00:08:41) trapsize 1805
+\i (00:08:41) zoom out 1 
+\i (00:08:41) setwindow pcb
+\i (00:08:41) zoom out 16182.6 9044.6
+\i (00:08:41) trapsize 1805
+\i (00:09:44) zoom in 1 
+\i (00:09:44) setwindow pcb
+\i (00:09:44) zoom in 13908.7 9549.9
+\t (00:09:44) Grids are drawn 80.0, 80.0 apart for enhanced viewing.
+\i (00:09:44) trapsize 902
+\i (00:09:48) zoom fit 
+\i (00:09:48) trapsize 648
+\i (00:09:59) zoom in 1 
+\i (00:09:59) setwindow pcb
+\i (00:09:59) zoom in 369.2 2099.6
+\t (00:09:59) Grids are drawn 40.0, 40.0 apart for enhanced viewing.
+\i (00:09:59) trapsize 324
+\i (00:09:59) zoom in 1 
+\i (00:09:59) setwindow pcb
+\i (00:09:59) zoom in 848.5 1872.9
+\t (00:09:59) Grids are drawn 20.0, 20.0 apart for enhanced viewing.
+\i (00:09:59) trapsize 162
+\i (00:10:00) zoom out 1 
+\i (00:10:00) setwindow pcb
+\i (00:10:00) zoom out 1787.8 2008.9
+\t (00:10:00) Grids are drawn 40.0, 40.0 apart for enhanced viewing.
+\i (00:10:00) trapsize 324
+\i (00:10:00) zoom out 1 
+\i (00:10:00) setwindow pcb
+\i (00:10:00) zoom out 1787.9 2008.9
+\t (00:10:00) Grids are drawn 80.0, 80.0 apart for enhanced viewing.
+\i (00:10:00) trapsize 648
+\i (00:10:00) zoom out 1 
+\i (00:10:00) setwindow pcb
+\i (00:10:00) zoom out 5085.0 2009.0
+\t (00:10:00) Grids are drawn 160.0, 160.0 apart for enhanced viewing.
+\i (00:10:00) trapsize 1296
+\i (00:10:01) zoom in 1 
+\i (00:10:01) setwindow pcb
+\i (00:10:01) zoom in 3115.7 254.2
+\t (00:10:01) Grids are drawn 80.0, 80.0 apart for enhanced viewing.
+\i (00:10:01) trapsize 648
+\i (00:10:01) zoom in 1 
+\i (00:10:01) setwindow pcb
+\i (00:10:01) zoom in -1015.3 254.2
+\t (00:10:01) Grids are drawn 40.0, 40.0 apart for enhanced viewing.
+\i (00:10:01) trapsize 324
+\i (00:10:02) zoom in 1 
+\i (00:10:02) setwindow pcb
+\i (00:10:02) zoom in 3674.6 455.1
+\t (00:10:02) Grids are drawn 20.0, 20.0 apart for enhanced viewing.
+\i (00:10:02) trapsize 162
+\i (00:10:06) QtSignal ColorVisibilityPane CVPViewDropdown CurrentIndexChanged "Film: MECH"
+\i (00:10:06) QtSignal ColorVisibilityPane CVPViewDropdown activated "Film: MECH"
+\i (00:10:08) zoom out 1 
+\i (00:10:08) setwindow pcb
+\i (00:10:08) zoom out 1232.5 655.9
+\t (00:10:08) Grids are drawn 40.0, 40.0 apart for enhanced viewing.
+\i (00:10:08) trapsize 324
+\i (00:10:11) zoom fit 
+\t (00:10:11) Grids are drawn 80.0, 80.0 apart for enhanced viewing.
+\i (00:10:11) trapsize 648
+\i (00:10:14) zoom in 1 
+\i (00:10:14) setwindow pcb
+\i (00:10:14) zoom in 1042.9 3213.8
+\t (00:10:14) Grids are drawn 40.0, 40.0 apart for enhanced viewing.
+\i (00:10:14) trapsize 324
+\i (00:10:17) QtSignal ColorVisibilityPane CVPViewDropdown CurrentIndexChanged "File: all_layers"
+\i (00:10:17) color -globvis off 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/NCROUTE_PATH' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/ASSEMBLY_TOP' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/CUT_MARKS' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/ASSEMBLY_BOTTOM' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/WB_GUIDE_LINE' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/OFF_GRID_AREA' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/SOLDERMASK_BOTTOM' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/SOLDERMASK_TOP' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/ASSEMBLY_DETAIL' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/SILKSCREEN_BOTTOM' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/SILKSCREEN_TOP' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/SWITCH_AREA_BOTTOM' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/SWITCH_AREA_TOP' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/BOTH_ROOMS' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/BOTTOM_ROOM' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/TOP_ROOM' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/PLACE_GRID_BOTTOM' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/PLACE_GRID_TOP' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/DIMENSION' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/TOOLING_CORNERS' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/ASSEMBLY_NOTES' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/PLATING_BAR' 
+\i (00:10:17) color -vis 'BOARD GEOMETRY/OUTLINE' 
+\i (00:10:17) color -vis 'COMPONENT VALUE/DISPLAY_BOTTOM' 
+\i (00:10:17) color -vis 'COMPONENT VALUE/DISPLAY_TOP' 
+\i (00:10:17) color -vis 'COMPONENT VALUE/SILKSCREEN_BOTTOM' 
+\i (00:10:17) color -vis 'COMPONENT VALUE/SILKSCREEN_TOP' 
+\i (00:10:17) color -vis 'COMPONENT VALUE/ASSEMBLY_BOTTOM' 
+\i (00:10:17) color -vis 'COMPONENT VALUE/ASSEMBLY_TOP' 
+\i (00:10:17) color -vis 'DEVICE TYPE/DISPLAY_BOTTOM' 
+\i (00:10:17) color -vis 'DEVICE TYPE/DISPLAY_TOP' 
+\i (00:10:17) color -vis 'DEVICE TYPE/SILKSCREEN_BOTTOM' 
+\i (00:10:17) color -vis 'DEVICE TYPE/SILKSCREEN_TOP' 
+\i (00:10:17) color -vis 'DEVICE TYPE/ASSEMBLY_BOTTOM' 
+\i (00:10:17) color -vis 'DEVICE TYPE/ASSEMBLY_TOP' 
+\i (00:10:17) color -vis 'DRAWING FORMAT/REVISION_DATA' 
+\i (00:10:17) color -vis 'DRAWING FORMAT/REVISION_BLOCK' 
+\i (00:10:17) color -vis 'DRAWING FORMAT/TITLE_DATA' 
+\i (00:10:17) color -vis 'DRAWING FORMAT/TITLE_BLOCK' 
+\i (00:10:17) color -vis 'DRAWING FORMAT/OUTLINE' 
+\i (00:10:17) color -vis 'DRC ERROR CLASS/TOP' 
+\i (00:10:17) color -vis 'DRC ERROR CLASS/BOTTOM' 
+\i (00:10:17) color -vis 'DRC ERROR CLASS/SOLDERMASK_BOTTOM' 
+\i (00:10:17) color -vis 'DRC ERROR CLASS/SOLDERMASK_TOP' 
+\i (00:10:17) color -vis 'DRC ERROR CLASS/PACKAGE_BOTTOM' 
+\i (00:10:17) color -vis 'DRC ERROR CLASS/PACKAGE_TOP' 
+\i (00:10:17) color -vis 'DRC ERROR CLASS/ALL' 
+\i (00:10:17) color -vis ETCH/TOP 
+\i (00:10:17) color -vis ETCH/BOTTOM 
+\i (00:10:17) color -vis MANUFACTURING/NCLEGEND-1-2 
+\i (00:10:17) color -vis MANUFACTURING/MARKUP 
+\i (00:10:17) color -vis MANUFACTURING/NO_PROBE_BOTTOM 
+\i (00:10:17) color -vis MANUFACTURING/NO_PROBE_TOP 
+\i (00:10:17) color -vis MANUFACTURING/AUTOSILK_BOTTOM 
+\i (00:10:17) color -vis MANUFACTURING/AUTOSILK_TOP 
+\i (00:10:17) color -vis MANUFACTURING/PROBE_BOTTOM 
+\i (00:10:17) color -vis MANUFACTURING/PROBE_TOP 
+\i (00:10:17) color -vis MANUFACTURING/NCDRILL_FIGURE 
+\i (00:10:17) color -vis MANUFACTURING/NCDRILL_LEGEND 
+\i (00:10:17) color -vis MANUFACTURING/NO_GLOSS_INTERNAL 
+\i (00:10:17) color -vis MANUFACTURING/NO_GLOSS_BOTTOM 
+\i (00:10:17) color -vis MANUFACTURING/NO_GLOSS_TOP 
+\i (00:10:17) color -vis MANUFACTURING/NO_GLOSS_ALL 
+\i (00:10:17) color -vis MANUFACTURING/PHOTOPLOT_OUTLINE 
+\i (00:10:17) color -vis ANALYSIS/PCB_TEMPERATURE 
+\i (00:10:17) color -vis ANALYSIS/HIGH_ISOCONTOUR 
+\i (00:10:17) color -vis ANALYSIS/MEDIUM3_ISOCONTOUR 
+\i (00:10:17) color -vis ANALYSIS/MEDIUM2_ISOCONTOUR 
+\i (00:10:17) color -vis ANALYSIS/MEDIUM1_ISOCONTOUR 
+\i (00:10:17) color -vis ANALYSIS/LOW_ISOCONTOUR 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/PASTEMASK_BOTTOM' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/PASTEMASK_TOP' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/DFA_BOUND_BOTTOM' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/DFA_BOUND_TOP' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/MODULES' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/DISPLAY_BOTTOM' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/DISPLAY_TOP' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/SOLDERMASK_BOTTOM' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/SOLDERMASK_TOP' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/BODY_CENTER' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/SILKSCREEN_BOTTOM' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/SILKSCREEN_TOP' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/PAD_STACK_NAME' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/PIN_NUMBER' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/PLACE_BOUND_BOTTOM' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/PLACE_BOUND_TOP' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/ASSEMBLY_BOTTOM' 
+\i (00:10:17) color -vis 'PACKAGE GEOMETRY/ASSEMBLY_TOP' 
+\i (00:10:17) color -vis 'PACKAGE KEEPIN/ALL' 
+\i (00:10:17) color -vis 'PACKAGE KEEPOUT/BOTTOM' 
+\i (00:10:17) color -vis 'PACKAGE KEEPOUT/TOP' 
+\i (00:10:17) color -vis 'PACKAGE KEEPOUT/ALL' 
+\i (00:10:17) color -vis PIN/TOP 
+\i (00:10:17) color -vis PIN/BOTTOM 
+\i (00:10:17) color -vis PIN/FILMMASKBOTTOM 
+\i (00:10:17) color -vis PIN/FILMMASKTOP 
+\i (00:10:17) color -vis PIN/PASTEMASK_BOTTOM 
+\i (00:10:17) color -vis PIN/PASTEMASK_TOP 
+\i (00:10:17) color -vis PIN/SOLDERMASK_BOTTOM 
+\i (00:10:17) color -vis PIN/SOLDERMASK_TOP 
+\i (00:10:17) color -vis 'REF DES/DISPLAY_BOTTOM' 
+\i (00:10:17) color -vis 'REF DES/DISPLAY_TOP' 
+\i (00:10:17) color -vis 'REF DES/SILKSCREEN_BOTTOM' 
+\i (00:10:17) color -vis 'REF DES/SILKSCREEN_TOP' 
+\i (00:10:17) color -vis 'REF DES/ASSEMBLY_BOTTOM' 
+\i (00:10:17) color -vis 'REF DES/ASSEMBLY_TOP' 
+\i (00:10:17) color -vis 'ROUTE KEEPIN/ALL' 
+\i (00:10:17) color -vis 'ROUTE KEEPOUT/TOP' 
+\i (00:10:17) color -vis 'ROUTE KEEPOUT/BOTTOM' 
+\i (00:10:17) color -vis 'ROUTE KEEPOUT/ALL' 
+\i (00:10:17) color -vis TOLERANCE/DISPLAY_BOTTOM 
+\i (00:10:17) color -vis TOLERANCE/DISPLAY_TOP 
+\i (00:10:17) color -vis TOLERANCE/SILKSCREEN_BOTTOM 
+\i (00:10:17) color -vis TOLERANCE/SILKSCREEN_TOP 
+\i (00:10:17) color -vis TOLERANCE/ASSEMBLY_BOTTOM 
+\i (00:10:17) color -vis TOLERANCE/ASSEMBLY_TOP 
+\i (00:10:17) color -vis 'USER PART NUMBER/DISPLAY_BOTTOM' 
+\i (00:10:17) color -vis 'USER PART NUMBER/DISPLAY_TOP' 
+\i (00:10:17) color -vis 'USER PART NUMBER/SILKSCREEN_BOTTOM' 
+\i (00:10:17) color -vis 'USER PART NUMBER/SILKSCREEN_TOP' 
+\i (00:10:17) color -vis 'USER PART NUMBER/ASSEMBLY_BOTTOM' 
+\i (00:10:17) color -vis 'USER PART NUMBER/ASSEMBLY_TOP' 
+\i (00:10:17) color -vis 'VIA CLASS/TOP' 
+\i (00:10:17) color -vis 'VIA CLASS/BOTTOM' 
+\i (00:10:17) color -vis 'VIA CLASS/FILMMASKBOTTOM' 
+\i (00:10:17) color -vis 'VIA CLASS/FILMMASKTOP' 
+\i (00:10:17) color -vis 'VIA CLASS/PASTEMASK_BOTTOM' 
+\i (00:10:17) color -vis 'VIA CLASS/PASTEMASK_TOP' 
+\i (00:10:17) color -vis 'VIA CLASS/SOLDERMASK_BOTTOM' 
+\i (00:10:17) color -vis 'VIA CLASS/SOLDERMASK_TOP' 
+\i (00:10:17) color -vis 'VIA KEEPOUT/TOP' 
+\i (00:10:17) color -vis 'VIA KEEPOUT/BOTTOM' 
+\i (00:10:17) color -vis 'VIA KEEPOUT/ALL' 
+\i (00:10:17) color -vis 'ANTI ETCH/TOP' 
+\i (00:10:17) color -vis 'ANTI ETCH/BOTTOM' 
+\i (00:10:17) color -vis 'ANTI ETCH/ALL' 
+\i (00:10:17) color -vis BOUNDARY/TOP 
+\i (00:10:17) color -vis BOUNDARY/BOTTOM 
+\i (00:10:17) color -vis BOUNDARY/ALL 
+\i (00:10:17) color -vis 'CONSTRAINT REGION/TOP' 
+\i (00:10:17) color -vis 'CONSTRAINT REGION/BOTTOM' 
+\i (00:10:17) color -vis 'CONSTRAINT REGION/INNER_PLANE_LAYERS' 
+\i (00:10:17) color -vis 'CONSTRAINT REGION/INNER_SIGNAL_LAYERS' 
+\i (00:10:17) color -vis 'CONSTRAINT REGION/OUTER_LAYERS' 
+\i (00:10:17) color -vis 'CONSTRAINT REGION/ALL' 
+\i (00:10:17) trapsize 324
+\i (00:10:17) QtSignal ColorVisibilityPane CVPViewDropdown activated "File: all_layers"
+\i (00:10:17) generaledit 
+\i (00:27:28) status 
+\i (00:27:28) generaledit 
+\i (00:31:28) setwindow form.status
+\i (00:31:28) FORM status done  
+\i (00:31:31) setwindow pcb
+\i (00:31:31) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "Start Page"
+\i (00:31:33) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged ee174tutorial
+\i (00:31:33) opencd C:/Users/Zack/Tutorial/Lib/symbols/C_200D_100LS_28D.dra 
+\t (00:31:34) Opening existing design...
+\i (00:31:34) trapsize 3
+\t (00:31:34) Grids are drawn 80.0, 80.0 apart for enhanced viewing.
+\i (00:31:34) trapsize 3
+\t (00:31:34)     Journal end - Tue Mar 21 17:41:44 2023

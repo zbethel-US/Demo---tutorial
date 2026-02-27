@@ -1,0 +1,72 @@
+
+**** 10/15/23 11:36:19 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "HW2-HW2sim"  [ c:\users\zack\tutorial\handset\hw2-pspicefiles\hw2\hw2sim.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "HW2sim.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Zack\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.4.0\PSpice.ini file:
+.lib "C:\Cadence\SPB_17.4\tools\pspice\library\Razavi.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.DC LIN V11 0 3 0.25 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\HW2.net" 
+
+
+
+**** INCLUDING HW2.net ****
+* source HW2
+M_M1         N00311 N00304 N00322 N00315 NFET4  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V1         N00304 0 1.9
+V_V2         N00315 0 0
+V_V3         N00311 0 1.5
+V_V4         N00322 0 1
+M_M2         N00828 N00832 N00808 N00808 PFET3  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+R_R1         0 N00828  1k TC=0,0 
+V_V5         N00832 0 1
+V_V6         N00808 0 0
+R_R2         0 N01105  1k TC=0,0 
+M_M3         N01105 N01097 N00808 N00808 PFET3  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V8         N01097 0 0
+V_V10         N01364 0 -1
+R_R3         0 N01372  1k TC=0,0 
+M_M4         N01372 N01364 N00808 N00808 PFET3  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+
+**** RESUMING HW2sim.cir ****
+.END
+
+
+ERROR(ORPSIM-15090): DC device V11 is undefined
+

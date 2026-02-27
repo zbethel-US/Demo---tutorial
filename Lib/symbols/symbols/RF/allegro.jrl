@@ -1,0 +1,271 @@
+\t (00:02:43) allegro 16.5 S031 (v16-5-13BV) i86
+\t (00:02:43)     Journal start - Sun Mar 02 19:07:42 2014
+\t (00:02:43)         Host=ENIAC User=stephen Pid=1268 CPUs=2
+\t (00:02:43) 
+\d (00:02:43) Database opened: //Wandererii/c/Academic/Ucsc/2013 - 2014/1 - 2013 Fall/EE174 F13/Laboratory/Source Material/pcb_lib_Orcad/symbols/RF/RF_LLB.brd
+\i (00:02:43) generaledit 
+\i (00:02:44) zoom in 1 
+\i (00:02:44) setwindow pcb
+\i (00:02:44) zoom in 2716.4 8939.5
+\i (00:02:44) trapsize 568
+\i (00:02:44) zoom in 1 
+\i (00:02:44) setwindow pcb
+\i (00:02:44) zoom in 2716.5 8939.5
+\i (00:02:44) trapsize 284
+\i (00:02:45) roam start
+\i (00:02:45) roam x 32
+\i (00:02:45) roam y -96
+\i (00:02:45) roam x 16
+\i (00:02:45) roam y -48
+\i (00:02:45) roam x 16
+\i (00:02:45) roam y -48
+\i (00:02:45) roam y -32
+\i (00:02:46) roam y -48
+\i (00:02:46) roam x -16
+\i (00:02:46) roam x -16
+\i (00:02:46) roam x -48
+\i (00:02:46) roam x -48
+\i (00:02:46) roam x -48
+\i (00:02:46) roam x -16
+\i (00:02:46) roam x -16
+\i (00:02:46) roam x -16
+\i (00:02:46) roam x -32
+\i (00:02:46) roam x -32
+\i (00:02:47) roam x -64
+\i (00:02:47) roam y 16
+\i (00:02:47) roam x -32
+\i (00:02:48) roam x 32
+\i (00:02:48) roam x 16
+\i (00:02:48) roam y -16
+\i (00:02:48) roam x 32
+\i (00:02:48) roam x 48
+\i (00:02:48) roam y -16
+\i (00:02:48) roam x 48
+\i (00:02:48) roam x 32
+\i (00:02:48) roam x 16
+\i (00:02:49) roam x 32
+\i (00:02:49) roam x 80
+\i (00:02:49) roam x 48
+\i (00:02:49) roam x 32
+\i (00:02:49) roam x 32
+\i (00:02:49) roam x 48
+\i (00:02:49) roam x 16
+\i (00:02:49) roam x 16
+\i (00:02:50) roam x 16
+\i (00:02:50) roam x 16
+\i (00:02:50) roam x 16
+\i (00:02:50) roam x 16
+\i (00:02:50) roam x 16
+\i (00:02:51) roam x 16
+\i (00:02:51) roam x 32
+\i (00:02:51) roam x 112
+\i (00:02:51) roam x 112
+\i (00:02:51) roam x 64
+\i (00:02:51) roam x 16
+\i (00:02:51) roam x -16
+\i (00:02:51) roam x -16
+\i (00:02:51) roam x -16
+\i (00:02:51) roam x -16
+\i (00:02:51) roam y 16
+\i (00:02:51) roam x -32
+\i (00:02:51) roam x -16
+\i (00:02:51) roam x -16
+\i (00:02:52) roam x -16
+\i (00:02:52) roam x -16
+\i (00:02:52) roam x -16
+\i (00:02:52) roam y 16
+\i (00:02:52) roam x -32
+\i (00:02:52) roam x -32
+\i (00:02:52) roam y 16
+\i (00:02:52) roam x -16
+\i (00:02:52) roam x -32
+\i (00:02:52) roam x -32
+\i (00:02:52) roam x -48
+\i (00:02:52) roam y 16
+\i (00:02:52) roam x -80
+\i (00:02:52) roam x -80
+\i (00:02:52) roam x -48
+\i (00:02:52) roam x -48
+\i (00:02:52) roam y -16
+\i (00:02:52) roam x -16
+\i (00:02:52) roam x -16
+\i (00:02:52) roam x -32
+\i (00:02:52) roam x -16
+\i (00:02:52) roam x -64
+\i (00:02:52) roam x -96
+\i (00:02:52) roam x -128
+\i (00:02:52) roam x -96
+\i (00:02:52) roam x -48
+\i (00:02:53) roam x 32
+\i (00:02:53) roam x 96
+\i (00:02:53) roam y -16
+\i (00:02:53) roam x 32
+\i (00:02:53) roam x 32
+\i (00:02:53) roam end
+\i (00:02:54) zoom in 1 
+\i (00:02:54) setwindow pcb
+\i (00:02:54) zoom in 2103.3 9495.8
+\i (00:02:54) trapsize 142
+\i (00:03:06) zoom out 1 
+\i (00:03:06) setwindow pcb
+\i (00:03:06) zoom out 2245.3 9319.8
+\i (00:03:06) trapsize 284
+\i (00:03:06) zoom out 1 
+\i (00:03:06) setwindow pcb
+\i (00:03:06) zoom out 2245.3 9319.9
+\i (00:03:06) trapsize 568
+\i (00:03:07) zoom in 1 
+\i (00:03:07) setwindow pcb
+\i (00:03:07) zoom in 2432.7 7974.4
+\i (00:03:07) trapsize 284
+\i (00:03:08) zoom out 1 
+\i (00:03:08) setwindow pcb
+\i (00:03:08) zoom out 2432.7 7974.4
+\i (00:03:08) trapsize 568
+\i (00:03:09) roam start
+\i (00:03:09) roam x 16
+\i (00:03:09) roam x 16
+\i (00:03:09) roam x 16
+\i (00:03:09) roam x 16
+\i (00:03:10) roam x 16
+\i (00:03:10) roam x 32
+\i (00:03:10) roam x 16
+\i (00:03:10) roam x 16
+\i (00:03:10) roam x 16
+\i (00:03:11) roam x 16
+\i (00:03:11) roam x 16
+\i (00:03:11) roam x 16
+\i (00:03:11) roam end
+\i (00:03:11) zoom in 1 
+\i (00:03:11) setwindow pcb
+\i (00:03:11) zoom in 5396.1 8326.3
+\i (00:03:11) trapsize 284
+\i (00:03:12) zoom out 1 
+\i (00:03:12) setwindow pcb
+\i (00:03:12) zoom out 5384.7 8320.7
+\i (00:03:12) trapsize 568
+\i (00:03:12) zoom out 1 
+\i (00:03:12) setwindow pcb
+\i (00:03:12) zoom out 5384.8 8315.0
+\i (00:03:12) trapsize 1135
+\i (00:03:13) zoom in 1 
+\i (00:03:13) setwindow pcb
+\i (00:03:13) zoom in 3579.3 10233.8
+\i (00:03:13) trapsize 568
+\i (00:03:17) zoom in 1 
+\i (00:03:17) setwindow pcb
+\i (00:03:17) zoom in 3579.3 10233.9
+\i (00:03:17) trapsize 284
+\i (00:03:17) zoom out 1 
+\i (00:03:17) setwindow pcb
+\i (00:03:17) zoom out 3579.4 10233.9
+\i (00:03:17) trapsize 568
+\i (00:03:44) zoom out 1 
+\i (00:03:44) setwindow pcb
+\i (00:03:44) zoom out 3204.6 9791.2
+\i (00:03:44) trapsize 1135
+\i (00:03:45) zoom in 1 
+\i (00:03:45) setwindow pcb
+\i (00:03:45) zoom in 2875.4 9280.1
+\i (00:03:45) trapsize 568
+\i (00:03:46) zoom out 1 
+\i (00:03:46) setwindow pcb
+\i (00:03:46) zoom out 4794.2 7440.8
+\i (00:03:46) trapsize 1135
+\i (00:03:46) roam start
+\i (00:03:46) roam end
+\i (00:03:47) zoom out 1 
+\i (00:03:47) setwindow pcb
+\i (00:03:47) zoom out 6781.1 5646.9
+\i (00:03:47) trapsize 1135
+\i (00:03:49) zoom out 1 
+\i (00:03:49) setwindow pcb
+\i (00:03:49) zoom out 2126.0 11164.8
+\i (00:03:49) trapsize 1135
+\i (00:03:49) zoom out 1 
+\i (00:03:49) setwindow pcb
+\i (00:03:49) zoom out 1899.0 10846.9
+\i (00:03:49) trapsize 1135
+\i (00:03:50) zoom out 1 
+\i (00:03:50) setwindow pcb
+\i (00:03:50) zoom out 2852.7 9439.1
+\i (00:03:50) trapsize 1135
+\i (00:03:50) zoom in 1 
+\i (00:03:50) setwindow pcb
+\i (00:03:50) zoom in 2898.1 9507.2
+\i (00:03:50) trapsize 568
+\i (00:03:50) zoom in 1 
+\i (00:03:50) setwindow pcb
+\i (00:03:50) zoom in 2898.1 9507.2
+\i (00:03:50) trapsize 284
+\i (00:03:50) zoom out 1 
+\i (00:03:50) setwindow pcb
+\i (00:03:50) zoom out 2898.1 9507.3
+\i (00:03:50) trapsize 568
+\i (00:04:20) zoom out 1 
+\i (00:04:20) setwindow pcb
+\i (00:04:20) zoom out 5203.0 8394.6
+\i (00:04:20) trapsize 1135
+\i (00:04:20) zoom out 1 
+\i (00:04:20) setwindow pcb
+\i (00:04:20) zoom out 7712.1 7236.4
+\i (00:04:20) trapsize 1135
+\i (00:04:20) zoom out 1 
+\i (00:04:20) setwindow pcb
+\i (00:04:20) zoom out 7871.0 7145.6
+\i (00:04:20) trapsize 1135
+\i (00:04:20) zoom in 1 
+\i (00:04:20) setwindow pcb
+\i (00:04:20) zoom in 7939.1 6668.8
+\i (00:04:20) trapsize 568
+\i (00:04:21) zoom in 1 
+\i (00:04:21) setwindow pcb
+\i (00:04:21) zoom in 4600.2 6952.7
+\i (00:04:21) trapsize 284
+\i (00:04:21) zoom out 1 
+\i (00:04:21) setwindow pcb
+\i (00:04:21) zoom out 4594.5 6924.3
+\i (00:04:21) trapsize 568
+\i (00:04:21) zoom out 1 
+\i (00:04:21) setwindow pcb
+\i (00:04:21) zoom out 4588.8 6844.8
+\i (00:04:21) trapsize 1135
+\i (00:04:21) zoom out 1 
+\i (00:04:21) setwindow pcb
+\i (00:04:21) zoom out 4419.5 6850.4
+\i (00:04:21) trapsize 1135
+\i (00:04:21) zoom in 1 
+\i (00:04:21) setwindow pcb
+\i (00:04:21) zoom in 3670.1 9529.9
+\i (00:04:21) trapsize 568
+\i (00:04:22) zoom in 1 
+\i (00:04:22) setwindow pcb
+\i (00:04:22) zoom in 3670.1 9529.9
+\i (00:04:22) trapsize 284
+\i (00:04:22) zoom out 1 
+\i (00:04:22) setwindow pcb
+\i (00:04:22) zoom out 3670.2 9530.0
+\i (00:04:22) trapsize 568
+\i (00:04:23) zoom in 1 
+\i (00:04:23) setwindow pcb
+\i (00:04:23) zoom in 2432.6 10108.9
+\i (00:04:23) trapsize 284
+\i (00:04:27) zoom out 1 
+\i (00:04:27) setwindow pcb
+\i (00:04:27) zoom out 2432.6 10109.0
+\i (00:04:27) trapsize 568
+\i (00:04:27) zoom out 1 
+\i (00:04:27) setwindow pcb
+\i (00:04:27) zoom out 2432.6 10108.9
+\i (00:04:27) trapsize 1135
+\i (00:04:30) open 
+\i (00:04:47) fillin "\\Wandererii\c\Academic\Ucsc\2013 - 2014\1 - 2013 Fall\EE174 F13\Laboratory\Lab-4 (Project)\Projects\FM Transmitter\Lib\RF_footprints.brd"
+\i (00:04:47) cd "\\Wandererii\c\Academic\Ucsc\2013 - 2014\1 - 2013 Fall\EE174 F13\Laboratory\Lab-4 (Project)\Projects\FM Transmitter\Lib"
+\t (00:04:48) Opening existing design...
+\i (00:04:49) fillin yes 
+\w (00:04:49) WARNING(SPMHDB-214): Allegro PCB Design L (legacy) opening an Allegro XL design.
+\w (00:04:49) WARNING(SPMHDB-213): DRC set to "out of date". This product supports a different DRC set than last product used on drawing.
+\w (00:04:49) WARNING(SPMHOD-33): Design was last saved by a different product (Allegro XL). Constraints and other design data may not be available with this product. Functionality between two products may also be equivalent, you should consult the product functionality matrix to determine differences.
+\i (00:04:50) fillin confirm
+\i (00:04:50) trapsize 363
+\t (00:04:51)     Journal end - Sun Mar 02 19:09:50 2014

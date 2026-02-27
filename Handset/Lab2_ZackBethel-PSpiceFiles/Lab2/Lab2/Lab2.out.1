@@ -1,0 +1,59 @@
+
+**** 10/17/23 00:00:20 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "Lab2-Lab2"  [ C:\Users\Zack\Tutorial\Handset\Lab2_ZackBethel-PSpiceFiles\Lab2\Lab2.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Lab2.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../lab2_zackbethel-pspicefiles/lab2_zackbethel.lib" 
+* From [PSPICE NETLIST] section of C:\Users\Zack\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.4.0\PSpice.ini file:
+.lib "C:\Cadence\SPB_17.4\tools\pspice\library\Razavi.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.OP
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\Lab2.net" 
+
+
+
+**** INCLUDING Lab2.net ****
+* source LAB2_ZACKBETHEL
+M_M1         N01190 N01152 0 0 NFET3-L0.5u  
++ L=0.5e-6  
++ W=5e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+V_V1         N01152 0 200mV
+V_V2         N01190 0 3
+M_M2         N01190 N01152 0 0 NFET3-L1u  
++ L=1e-6  
++ W=10e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+M_M3         N01190 N01152 0 0 NFET3-L2u  
++ L=2e-6  
++ W=20e-6  
++ AD=7.5e-12  
++ AS=7.5e-12       
+
+**** RESUMING Lab2.cir ****
+.END
+
+
+ERROR(ORPSIM-15113): Model 5u used by M_M1 is undefined
+

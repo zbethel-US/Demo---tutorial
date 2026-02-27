@@ -1,0 +1,21 @@
+** Profile: "Lab2-Lab2_v2_zackB"  [ c:\users\zack\tutorial\handset\lab2_v2_zackb-pspicefiles\lab2\lab2_v2_zackb.sim ] 
+
+** Creating circuit file "Lab2_v2_zackB.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../lab2_v2_zackb-pspicefiles/lab2_v2_zackb.lib" 
+* From [PSPICE NETLIST] section of C:\Users\Zack\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.4.0\PSpice.ini file:
+.lib "C:\Cadence\SPB_17.4\tools\pspice\library\Razavi.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.DC LIN V_V2 0 3 0.01 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\Lab2.net" 
+
+
+.END

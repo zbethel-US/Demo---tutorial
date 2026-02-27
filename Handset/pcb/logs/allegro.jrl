@@ -1,0 +1,599 @@
+\t (00:02:29) allegro 17.4 S013 Windows SPB 64-bit Edition
+\t (00:02:29)     Journal start - Thu Mar 23 22:12:55 2023
+\t (00:02:29)         Host=DESKTOP-3FOQ81C User=Zack Pid=21464 CPUs=12
+\t (00:02:29) CmdLine= C:\Cadence\SPB_17.4\tools\bin\allegro.exe
+\t (00:02:29) 
+\d (00:02:29) Design opened: C:/Users/Zack/Tutorial/Handset/pcb/ee174tutorial.brd
+\i (00:02:29) generaledit 
+\i (00:02:34) QtSignal ColorVisibilityPane CVPViewDropdown CurrentIndexChanged "File: all_layers"
+\i (00:02:34) color -globvis off 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/NCROUTE_PATH' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/ASSEMBLY_TOP' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/CUT_MARKS' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/ASSEMBLY_BOTTOM' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/WB_GUIDE_LINE' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/OFF_GRID_AREA' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/SOLDERMASK_BOTTOM' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/SOLDERMASK_TOP' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/ASSEMBLY_DETAIL' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/SILKSCREEN_BOTTOM' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/SILKSCREEN_TOP' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/SWITCH_AREA_BOTTOM' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/SWITCH_AREA_TOP' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/BOTH_ROOMS' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/BOTTOM_ROOM' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/TOP_ROOM' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/PLACE_GRID_BOTTOM' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/PLACE_GRID_TOP' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/DIMENSION' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/TOOLING_CORNERS' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/ASSEMBLY_NOTES' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/PLATING_BAR' 
+\i (00:02:34) color -vis 'BOARD GEOMETRY/OUTLINE' 
+\i (00:02:34) color -vis 'COMPONENT VALUE/DISPLAY_BOTTOM' 
+\i (00:02:34) color -vis 'COMPONENT VALUE/DISPLAY_TOP' 
+\i (00:02:34) color -vis 'COMPONENT VALUE/SILKSCREEN_BOTTOM' 
+\i (00:02:34) color -vis 'COMPONENT VALUE/SILKSCREEN_TOP' 
+\i (00:02:34) color -vis 'COMPONENT VALUE/ASSEMBLY_BOTTOM' 
+\i (00:02:34) color -vis 'COMPONENT VALUE/ASSEMBLY_TOP' 
+\i (00:02:34) color -vis 'DEVICE TYPE/DISPLAY_BOTTOM' 
+\i (00:02:34) color -vis 'DEVICE TYPE/DISPLAY_TOP' 
+\i (00:02:34) color -vis 'DEVICE TYPE/SILKSCREEN_BOTTOM' 
+\i (00:02:34) color -vis 'DEVICE TYPE/SILKSCREEN_TOP' 
+\i (00:02:34) color -vis 'DEVICE TYPE/ASSEMBLY_BOTTOM' 
+\i (00:02:34) color -vis 'DEVICE TYPE/ASSEMBLY_TOP' 
+\i (00:02:34) color -vis 'DRAWING FORMAT/REVISION_DATA' 
+\i (00:02:34) color -vis 'DRAWING FORMAT/REVISION_BLOCK' 
+\i (00:02:34) color -vis 'DRAWING FORMAT/TITLE_DATA' 
+\i (00:02:34) color -vis 'DRAWING FORMAT/TITLE_BLOCK' 
+\i (00:02:34) color -vis 'DRAWING FORMAT/OUTLINE' 
+\i (00:02:34) color -vis 'DRC ERROR CLASS/TOP' 
+\i (00:02:34) color -vis 'DRC ERROR CLASS/BOTTOM' 
+\i (00:02:34) color -vis 'DRC ERROR CLASS/SOLDERMASK_BOTTOM' 
+\i (00:02:34) color -vis 'DRC ERROR CLASS/SOLDERMASK_TOP' 
+\i (00:02:34) color -vis 'DRC ERROR CLASS/PACKAGE_BOTTOM' 
+\i (00:02:34) color -vis 'DRC ERROR CLASS/PACKAGE_TOP' 
+\i (00:02:34) color -vis 'DRC ERROR CLASS/ALL' 
+\i (00:02:34) color -vis ETCH/TOP 
+\i (00:02:34) color -vis ETCH/BOTTOM 
+\i (00:02:34) color -vis MANUFACTURING/NCLEGEND-1-2 
+\i (00:02:34) color -vis MANUFACTURING/MARKUP 
+\i (00:02:34) color -vis MANUFACTURING/NO_PROBE_BOTTOM 
+\i (00:02:34) color -vis MANUFACTURING/NO_PROBE_TOP 
+\i (00:02:34) color -vis MANUFACTURING/AUTOSILK_BOTTOM 
+\i (00:02:34) color -vis MANUFACTURING/AUTOSILK_TOP 
+\i (00:02:34) color -vis MANUFACTURING/PROBE_BOTTOM 
+\i (00:02:34) color -vis MANUFACTURING/PROBE_TOP 
+\i (00:02:34) color -vis MANUFACTURING/NCDRILL_FIGURE 
+\i (00:02:34) color -vis MANUFACTURING/NCDRILL_LEGEND 
+\i (00:02:34) color -vis MANUFACTURING/NO_GLOSS_INTERNAL 
+\i (00:02:34) color -vis MANUFACTURING/NO_GLOSS_BOTTOM 
+\i (00:02:34) color -vis MANUFACTURING/NO_GLOSS_TOP 
+\i (00:02:34) color -vis MANUFACTURING/NO_GLOSS_ALL 
+\i (00:02:34) color -vis MANUFACTURING/PHOTOPLOT_OUTLINE 
+\i (00:02:34) color -vis ANALYSIS/PCB_TEMPERATURE 
+\i (00:02:34) color -vis ANALYSIS/HIGH_ISOCONTOUR 
+\i (00:02:34) color -vis ANALYSIS/MEDIUM3_ISOCONTOUR 
+\i (00:02:34) color -vis ANALYSIS/MEDIUM2_ISOCONTOUR 
+\i (00:02:34) color -vis ANALYSIS/MEDIUM1_ISOCONTOUR 
+\i (00:02:34) color -vis ANALYSIS/LOW_ISOCONTOUR 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/PASTEMASK_BOTTOM' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/PASTEMASK_TOP' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/DFA_BOUND_BOTTOM' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/DFA_BOUND_TOP' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/MODULES' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/DISPLAY_BOTTOM' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/DISPLAY_TOP' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/SOLDERMASK_BOTTOM' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/SOLDERMASK_TOP' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/BODY_CENTER' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/SILKSCREEN_BOTTOM' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/SILKSCREEN_TOP' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/PAD_STACK_NAME' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/PIN_NUMBER' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/PLACE_BOUND_BOTTOM' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/PLACE_BOUND_TOP' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/ASSEMBLY_BOTTOM' 
+\i (00:02:34) color -vis 'PACKAGE GEOMETRY/ASSEMBLY_TOP' 
+\i (00:02:34) color -vis 'PACKAGE KEEPIN/ALL' 
+\i (00:02:34) color -vis 'PACKAGE KEEPOUT/BOTTOM' 
+\i (00:02:34) color -vis 'PACKAGE KEEPOUT/TOP' 
+\i (00:02:34) color -vis 'PACKAGE KEEPOUT/ALL' 
+\i (00:02:34) color -vis PIN/TOP 
+\i (00:02:34) color -vis PIN/BOTTOM 
+\i (00:02:34) color -vis PIN/FILMMASKBOTTOM 
+\i (00:02:34) color -vis PIN/FILMMASKTOP 
+\i (00:02:34) color -vis PIN/PASTEMASK_BOTTOM 
+\i (00:02:34) color -vis PIN/PASTEMASK_TOP 
+\i (00:02:34) color -vis PIN/SOLDERMASK_BOTTOM 
+\i (00:02:34) color -vis PIN/SOLDERMASK_TOP 
+\i (00:02:34) color -vis 'REF DES/DISPLAY_BOTTOM' 
+\i (00:02:34) color -vis 'REF DES/DISPLAY_TOP' 
+\i (00:02:34) color -vis 'REF DES/SILKSCREEN_BOTTOM' 
+\i (00:02:34) color -vis 'REF DES/SILKSCREEN_TOP' 
+\i (00:02:34) color -vis 'REF DES/ASSEMBLY_BOTTOM' 
+\i (00:02:34) color -vis 'REF DES/ASSEMBLY_TOP' 
+\i (00:02:34) color -vis 'ROUTE KEEPIN/ALL' 
+\i (00:02:34) color -vis 'ROUTE KEEPOUT/TOP' 
+\i (00:02:34) color -vis 'ROUTE KEEPOUT/BOTTOM' 
+\i (00:02:34) color -vis 'ROUTE KEEPOUT/ALL' 
+\i (00:02:34) color -vis TOLERANCE/DISPLAY_BOTTOM 
+\i (00:02:34) color -vis TOLERANCE/DISPLAY_TOP 
+\i (00:02:34) color -vis TOLERANCE/SILKSCREEN_BOTTOM 
+\i (00:02:34) color -vis TOLERANCE/SILKSCREEN_TOP 
+\i (00:02:34) color -vis TOLERANCE/ASSEMBLY_BOTTOM 
+\i (00:02:34) color -vis TOLERANCE/ASSEMBLY_TOP 
+\i (00:02:34) color -vis 'USER PART NUMBER/DISPLAY_BOTTOM' 
+\i (00:02:34) color -vis 'USER PART NUMBER/DISPLAY_TOP' 
+\i (00:02:34) color -vis 'USER PART NUMBER/SILKSCREEN_BOTTOM' 
+\i (00:02:34) color -vis 'USER PART NUMBER/SILKSCREEN_TOP' 
+\i (00:02:34) color -vis 'USER PART NUMBER/ASSEMBLY_BOTTOM' 
+\i (00:02:34) color -vis 'USER PART NUMBER/ASSEMBLY_TOP' 
+\i (00:02:34) color -vis 'VIA CLASS/TOP' 
+\i (00:02:34) color -vis 'VIA CLASS/BOTTOM' 
+\i (00:02:34) color -vis 'VIA CLASS/FILMMASKBOTTOM' 
+\i (00:02:34) color -vis 'VIA CLASS/FILMMASKTOP' 
+\i (00:02:34) color -vis 'VIA CLASS/PASTEMASK_BOTTOM' 
+\i (00:02:34) color -vis 'VIA CLASS/PASTEMASK_TOP' 
+\i (00:02:34) color -vis 'VIA CLASS/SOLDERMASK_BOTTOM' 
+\i (00:02:34) color -vis 'VIA CLASS/SOLDERMASK_TOP' 
+\i (00:02:34) color -vis 'VIA KEEPOUT/TOP' 
+\i (00:02:34) color -vis 'VIA KEEPOUT/BOTTOM' 
+\i (00:02:34) color -vis 'VIA KEEPOUT/ALL' 
+\i (00:02:34) color -vis 'ANTI ETCH/TOP' 
+\i (00:02:34) color -vis 'ANTI ETCH/BOTTOM' 
+\i (00:02:34) color -vis 'ANTI ETCH/ALL' 
+\i (00:02:34) color -vis BOUNDARY/TOP 
+\i (00:02:34) color -vis BOUNDARY/BOTTOM 
+\i (00:02:34) color -vis BOUNDARY/ALL 
+\i (00:02:34) color -vis 'CONSTRAINT REGION/TOP' 
+\i (00:02:34) color -vis 'CONSTRAINT REGION/BOTTOM' 
+\i (00:02:34) color -vis 'CONSTRAINT REGION/INNER_PLANE_LAYERS' 
+\i (00:02:34) color -vis 'CONSTRAINT REGION/INNER_SIGNAL_LAYERS' 
+\i (00:02:34) color -vis 'CONSTRAINT REGION/OUTER_LAYERS' 
+\i (00:02:34) color -vis 'CONSTRAINT REGION/ALL' 
+\i (00:02:34) trapsize 338
+\i (00:02:34) QtSignal ColorVisibilityPane CVPViewDropdown activated "File: all_layers"
+\i (00:02:34) generaledit 
+\i (00:02:41) zoom fit 
+\i (00:02:41) trapsize 434
+\i (00:02:53) plot 
+\i (00:02:56) plotwint initialize "Adobe PDF"
+\i (00:02:56) plotwint orientation 1
+\i (00:02:56) plotwint papername "Letter"
+\i (00:02:56) plotwint scale 100
+\i (00:02:56) plotwint copies 1
+\i (00:02:56) plotwint defaultsource 15
+\i (00:02:56) plotwint printquality 1200
+\i (00:02:56) plotwint color 2
+\i (00:02:56) plotwint execute
+\i (00:05:29) 3d 
+\i (00:05:32) QtSignal 3DUniFilterDialog UniFilterOuterLayersButton clicked on
+\i (00:05:33) QtSignal 3DUniFilterDialog UniFilterOkButton clicked
+\i (00:05:35) generaledit 
+\i (00:05:45) QtSignal pcb3dViewer pcb3dViewer closed
+\i (00:05:47) 3d 
+\i (00:05:48) QtSignal 3DUniFilterDialog UniFilterAllLayersButton clicked on
+\i (00:05:49) QtSignal 3DUniFilterDialog UniFilterOkButton clicked
+\i (00:05:51) generaledit 
+\i (00:05:52) QtSignal pcb3dViewer pcb3dViewerCanvas keyPressEvent 16777249 67108864 false 1
+\i (00:05:52) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasWheelEvent 340 348 660 486 0 67108864 +
+\i (00:05:52) QtSignal 120
+\i (00:05:53) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasWheelEvent 340 348 660 486 0 67108864 +
+\i (00:05:53) QtSignal 120
+\i (00:05:54) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMousePressEvent 735 192 1055 330 1 1 +
+\i (00:05:54) QtSignal 0 "163.67" "369.733" "8.04565"
+\i (00:05:54) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMouseReleaseEvent 576 366 896 504 1 0 +
+\i (00:05:54) QtSignal 0 "142.975" "299.108" "-53.1054"
+\i (00:05:55) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMousePressEvent 770 402 1090 540 1 1 +
+\i (00:05:55) QtSignal 0 "203.85" "349.654" "-65.7573"
+\i (00:05:56) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMouseReleaseEvent 770 402 1090 540 1 +
+\i (00:05:56) QtSignal 0 0 "203.85" "349.654" "-65.7573"
+\i (00:05:56) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMousePressEvent 783 193 1103 331 4 4 +
+\i (00:05:56) QtSignal 0 "177.597" "383.373" "7.69421"
+\i (00:05:56) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.597" "383.373" "7.69421" +
+\i (00:05:56) QtSignal "177.167" "383.229" "8.04565"
+\i (00:05:56) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.598" "383.373" "7.69287" +
+\i (00:05:56) QtSignal "177.024" "382.799" "7.69287"
+\i (00:05:56) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.6" "383.375" "7.69282" +
+\i (00:05:56) QtSignal "176.738" "382.513" "7.69282"
+\i (00:05:56) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.601" "383.376" "7.69283" +
+\i (00:05:56) QtSignal "174.73" "379.931" "6.98995"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.607" "383.385" "7.69545" +
+\i (00:05:57) QtSignal "175.597" "380.8" "6.99256"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.612" "383.391" "7.69806" +
+\i (00:05:57) QtSignal "176.175" "380.807" "6.29229"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.614" "383.398" "7.70333" +
+\i (00:05:57) QtSignal "174.167" "378.229" "5.59467"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.62" "383.41" "7.71122" +
+\i (00:05:57) QtSignal "175.179" "378.96" "5.25112"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.624" "383.422" "7.72049" +
+\i (00:05:57) QtSignal "173.603" "375.957" "3.50317"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.631" "383.441" "7.73623" +
+\i (00:05:57) QtSignal "172.173" "373.966" "2.81603"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.64" "383.465" "7.75461" +
+\i (00:05:57) QtSignal "168.305" "369.252" "1.78009"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.657" "383.501" "7.77695" +
+\i (00:05:57) QtSignal "165.593" "364.55" "-0.657672"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.679" "383.548" "7.80849" +
+\i (00:05:57) QtSignal "157.716" "350.098" "-8.70932"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.713" "383.633" "7.87024" +
+\i (00:05:57) QtSignal "166.942" "365.688" "-0.915827"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.732" "383.679" "7.90309" +
+\i (00:05:57) QtSignal "170.982" "371.476" "1.22568"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.743" "383.71" "7.92805" +
+\i (00:05:57) QtSignal "176.02" "380.839" "6.52227"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.746" "383.717" "7.9333" +
+\i (00:05:57) QtSignal "177.171" "381.995" "6.52753"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.746" "383.722" "7.93858" +
+\i (00:05:57) QtSignal "177.746" 382 "5.82993"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.745" "383.727" "7.94645" +
+\i (00:05:57) QtSignal "177.457" "381.718" "5.8378"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.744" "383.733" "7.95434" +
+\i (00:05:57) QtSignal "178.031" "383.446" "7.25145"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.743" "383.734" "7.95699" +
+\i (00:05:57) QtSignal "177.887" "383.59" "7.60554"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.743" "383.734" "7.9583" +
+\i (00:05:57) QtSignal "178.03" "383.448" "7.25541"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.742" "383.736" "7.96092" +
+\i (00:05:57) QtSignal "178.029" "384.023" "7.96092"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.741" "383.735" "7.96093" +
+\i (00:05:57) QtSignal "182.91" "388.33" "7.25805"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.729" "383.725" "7.96358" +
+\i (00:05:57) QtSignal "181.749" "387.745" "7.96358"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.72" "383.716" "7.96358" +
+\i (00:05:57) QtSignal "180.305" "386.301" "7.96358"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.714" "383.71" "7.96358" +
+\i (00:05:57) QtSignal "183.314" "389.023" "7.61214"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.702" "383.699" "7.96488" +
+\i (00:05:57) QtSignal "182.009" "388.006" "7.96488"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.692" "383.689" "7.96489" +
+\i (00:05:57) QtSignal "181.138" "387.135" "7.9649"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.684" "383.681" "7.9649" +
+\i (00:05:57) QtSignal "181.13" "387.127" "7.9649"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.677" "383.674" "7.96491" +
+\i (00:05:57) QtSignal "180.261" "386.258" "7.96491"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.671" "383.668" "7.96491" +
+\i (00:05:57) QtSignal "179.681" "385.678" "7.96491"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.666" "383.664" "7.96485" +
+\i (00:05:57) QtSignal "179.389" "385.386" "7.96485"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.662" "383.66" "7.96486" +
+\i (00:05:57) QtSignal "181.252" "386.962" "7.61342"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.654" "383.652" "7.9662" +
+\i (00:05:57) QtSignal "178.803" "384.801" "7.9662"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.652" "383.65" "7.96614" +
+\i (00:05:57) QtSignal "179.662" "385.66" "7.96614"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.647" "383.645" "7.96619" +
+\i (00:05:57) QtSignal "179.944" "385.369" "7.26331"
+\i (00:05:57) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.642" "383.642" "7.96876" +
+\i (00:05:57) QtSignal "179.795" "385.509" "7.61732"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.637" "383.638" "7.9701" +
+\i (00:05:58) QtSignal "179.072" "385.074" "7.9701"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.633" "383.635" "7.9701" +
+\i (00:05:58) QtSignal "178.926" "384.64" "7.61866"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.63" "383.633" "7.97144" +
+\i (00:05:58) QtSignal "179.353" "384.782" "7.26855"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.626" "383.631" "7.97406" +
+\i (00:05:58) QtSignal "179.636" "385.067" "7.27118"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.621" "383.628" "7.97667" +
+\i (00:05:58) QtSignal "180.636" "385.208" "6.21946"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.613" "383.625" "7.98325" +
+\i (00:05:58) QtSignal "180.628" "385.205" "6.22604"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.605" "383.623" "7.98985" +
+\i (00:05:58) QtSignal "179.041" "384.485" "7.28697"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.602" "383.622" "7.99248" +
+\i (00:05:58) QtSignal "178.032" "383.765" "7.64104"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.601" "383.621" "7.99379" +
+\i (00:05:58) QtSignal "178.031" "383.765" "7.64234"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.599" "383.621" "7.99512" +
+\i (00:05:58) QtSignal "178.317" "384.052" "7.64367"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.598" "383.621" "7.99641" +
+\i (00:05:58) QtSignal "177.741" "383.477" "7.64496"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.597" "383.621" "7.99773" +
+\i (00:05:58) QtSignal "177.741" "383.478" "7.64629"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.597" "383.622" "7.99904" +
+\i (00:05:58) QtSignal "177.884" "383.335" "7.29616"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.596" "383.623" "8.00165" +
+\i (00:05:58) QtSignal "177.739" "383.479" "7.65021"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.595" "383.623" "8.00296" +
+\i (00:05:58) QtSignal "177.882" "383.336" "7.30007"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.594" "383.624" "8.00558" +
+\i (00:05:58) QtSignal "177.307" "383.337" "8.00557"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.595" "383.625" "8.00559" +
+\i (00:05:58) QtSignal "177.738" "383.481" "7.65415"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.594" "383.625" "8.0069" +
+\i (00:05:58) QtSignal "177.45" "383.195" "7.65545"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.594" "383.627" "8.0082" +
+\i (00:05:58) QtSignal "177.307" "383.339" "8.0082"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.595" "383.627" "8.00819" +
+\i (00:05:58) QtSignal "177.308" "383.34" "8.00819"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.595" "383.628" "8.00817" +
+\i (00:05:58) QtSignal "177.308" "383.341" "8.00817"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.596" "383.628" "8.00817" +
+\i (00:05:58) QtSignal "177.309" "383.341" "8.00817"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.597" "383.629" "8.00822" +
+\i (00:05:58) QtSignal "176.879" "382.624" "7.65678"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.598" "383.632" "8.00949" +
+\i (00:05:58) QtSignal "176.736" "382.196" "7.30661"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.6" "383.635" "8.01215" +
+\i (00:05:58) QtSignal "175.589" "381.625" "8.01215"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.604" "383.64" "8.01218" +
+\i (00:05:58) QtSignal "173.727" "379.476" "7.66074"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.613" "383.649" "8.01347" +
+\i (00:05:58) QtSignal "176.464" "382.501" "8.01347"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.615" "383.652" "8.01348" +
+\i (00:05:58) QtSignal "175.031" "381.067" "8.01347"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.621" "383.658" "8.01347" +
+\i (00:05:58) QtSignal "175.898" "381.935" "8.01347"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.625" "383.661" "8.01348" +
+\i (00:05:58) QtSignal "177.338" "383.374" "8.01348"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.625" "383.662" "8.01347" +
+\i (00:05:58) QtSignal "177.338" "383.375" "8.01347"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.626" "383.663" "8.01346" +
+\i (00:05:58) QtSignal "177.339" "383.376" "8.01346"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.627" "383.663" "8.01348" +
+\i (00:05:58) QtSignal "177.339" "383.376" "8.01348"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.627" "383.664" "8.01347" +
+\i (00:05:58) QtSignal "177.34" "383.377" "8.01347"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.628" "383.665" "8.01347" +
+\i (00:05:58) QtSignal "177.341" "383.378" "8.01347"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.629" "383.665" "8.01345" +
+\i (00:05:58) QtSignal "177.341" "383.378" "8.01345"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.629" "383.666" "8.01346" +
+\i (00:05:58) QtSignal "177.342" "383.379" "8.01346"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.63" "383.667" "8.01344" +
+\i (00:05:58) QtSignal "177.343" "383.379" "8.01344"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.63" "383.667" "8.01345" +
+\i (00:05:58) QtSignal "177.056" "383.093" "8.01345"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.632" "383.669" "8.01346" +
+\i (00:05:58) QtSignal "176.77" "382.807" "8.01346"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.634" "383.671" "8.01346" +
+\i (00:05:58) QtSignal "177.634" "383.671" "8.01346"
+\i (00:05:58) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.634" "383.671" "8.01346" +
+\i (00:05:58) QtSignal "177.346" "383.383" "8.01346"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.634" "383.671" "8.01343" +
+\i (00:05:59) QtSignal "177.347" "383.384" "8.01343"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.635" "383.672" "8.01346" +
+\i (00:05:59) QtSignal "177.491" "383.815" "8.36491"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.635" "383.671" "8.01213" +
+\i (00:05:59) QtSignal "177.205" "383.528" "8.36357"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.637" "383.671" "8.01081" +
+\i (00:05:59) QtSignal "177.493" "383.815" "8.36225"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.637" "383.671" "8.00949" +
+\i (00:05:59) QtSignal "177.35" "383.384" "8.00949"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.638" "383.671" "8.0095" +
+\i (00:05:59) QtSignal "177.064" "383.671" "8.71239"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.64" "383.671" "8.00692" +
+\i (00:05:59) QtSignal "177.353" "383.958" "8.70981"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.641" "383.67" "8.00427" +
+\i (00:05:59) QtSignal "177.497" "383.813" "8.35571"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.641" "383.669" "8.00293" +
+\i (00:05:59) QtSignal "176.493" "384.243" "10.1116"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.645" "383.667" "7.99506" +
+\i (00:05:59) QtSignal "174.918" "383.522" "11.158"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.653" "383.665" "7.98327" +
+\i (00:05:59) QtSignal "174.926" "383.52" "11.1463"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.661" "383.663" "7.97141" +
+\i (00:05:59) QtSignal "172.35" "382.657" "13.243"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.676" "383.662" "7.95172" +
+\i (00:05:59) QtSignal "175.667" "383.375" "10.0604"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.682" "383.662" "7.94386" +
+\i (00:05:59) QtSignal "176.247" "383.374" "9.34963"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.686" "383.661" "7.93862" +
+\i (00:05:59) QtSignal "176.968" "383.805" "8.99295"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "177.688" "383.661" "7.93466" +
+\i (00:05:59) QtSignal "177.545" "383.804" "8.28611"
+\i (00:05:59) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMouseReleaseEvent 488 375 808 513 4 0 +
+\i (00:05:59) QtSignal 0 "177.689" "383.66" "7.93332"
+\t (00:06:03) Grids are drawn 160.0, 160.0 apart for enhanced viewing.
+\i (00:06:03) trapsize 1101
+\i (00:06:05) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasWheelEvent 409 313 1370 366 0 67108864 +
+\i (00:06:05) QtSignal 120
+\i (00:06:05) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasWheelEvent 409 312 1370 365 0 67108864 +
+\i (00:06:05) QtSignal 120
+\i (00:06:05) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasWheelEvent 409 312 1370 365 0 67108864 +
+\i (00:06:05) QtSignal 120
+\i (00:06:05) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasWheelEvent 409 312 1370 365 0 67108864 +
+\i (00:06:05) QtSignal 120
+\i (00:06:05) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasWheelEvent 409 312 1370 365 0 67108864 +
+\i (00:06:05) QtSignal 120
+\i (00:06:06) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasWheelEvent 409 312 1370 365 0 67108864 +
+\i (00:06:06) QtSignal 120
+\i (00:06:06) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMousePressEvent 462 206 1423 259 4 4 +
+\i (00:06:06) QtSignal 0 "162.718" "416.93" "67.0154"
+\i (00:06:06) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.718" "416.93" "67.0154" +
+\i (00:06:06) QtSignal "162.601" "416.812" "67.0154"
+\i (00:06:06) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.719" "416.93" "67.0154" +
+\i (00:06:06) QtSignal "162.131" "416.108" "66.7277"
+\i (00:06:06) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.721" "416.933" "67.0162" +
+\i (00:06:06) QtSignal "162.545" "416.169" "66.2968"
+\i (00:06:06) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.721" "416.935" "67.0183" +
+\i (00:06:06) QtSignal "161.665" "415.174" "66.155"
+\i (00:06:06) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.725" "416.941" "67.0206" +
+\i (00:06:06) QtSignal "161.61" "414.064" "64.8625"
+\i (00:06:06) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.73" "416.951" "67.0267" +
+\i (00:06:06) QtSignal "161.908" "414.249" "64.7247"
+\i (00:06:06) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.733" "416.959" "67.0332" +
+\i (00:06:06) QtSignal "161.618" "414.082" "64.875"
+\i (00:06:06) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.738" "416.969" "67.0392" +
+\i (00:06:06) QtSignal "161.329" "413.445" "64.4494"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.743" "416.98" "67.0465" +
+\i (00:06:07) QtSignal "161.628" "413.868" "64.6006"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.748" "416.991" "67.0534" +
+\i (00:06:07) QtSignal "161.868" "412.469" "62.5932"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.752" "417.005" "67.066" +
+\i (00:06:07) QtSignal "161.05" "410.252" "60.8793"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.76" "417.027" "67.0834" +
+\i (00:06:07) QtSignal "161.704" "412.212" "62.4793"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.765" "417.043" "67.0963" +
+\i (00:06:07) QtSignal "162.237" "412.873" "62.6361"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.768" "417.056" "67.1089" +
+\i (00:06:07) QtSignal "162.886" "414.12" "63.3681"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.769" "417.065" "67.1194" +
+\i (00:06:07) QtSignal "162.182" "413.894" "63.9541"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.772" "417.075" "67.1283" +
+\i (00:06:07) QtSignal "162.361" "415.372" "65.5457"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.773" "417.081" "67.1328" +
+\i (00:06:07) QtSignal "161.952" "415.084" "65.694"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.777" "417.087" "67.1368" +
+\i (00:06:07) QtSignal "161.427" "413.975" "64.9786"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.782" "417.098" "67.1429" +
+\i (00:06:07) QtSignal "161.49" "414.631" "65.7041"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.787" "417.106" "67.1469" +
+\i (00:06:07) QtSignal "162.141" "415.638" "66.1398"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.789" "417.111" "67.1498" +
+\i (00:06:07) QtSignal "162.496" "416.7" "67.0059"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.791" "417.112" "67.1501" +
+\i (00:06:07) QtSignal "162.791" "417.112" "67.1501"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.791" "417.112" "67.1501" +
+\i (00:06:07) QtSignal "162.673" "416.995" "67.1501"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.791" "417.113" "67.1501" +
+\i (00:06:07) QtSignal "162.556" "416.878" "67.1501"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.792" "417.113" "67.1501" +
+\i (00:06:07) QtSignal "162.439" "416.761" "67.1501"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.793" "417.115" "67.1502" +
+\i (00:06:07) QtSignal "162.676" "416.997" "67.1502"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.793" "417.115" "67.1501" +
+\i (00:06:07) QtSignal "162.559" "416.645" "66.8624"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.794" "417.117" "67.1509" +
+\i (00:06:07) QtSignal "162.559" "416.882" "67.1509"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.795" "417.117" "67.1509" +
+\i (00:06:07) QtSignal "162.502" "416.706" "67.007"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.796" "417.119" "67.1513" +
+\i (00:06:07) QtSignal "162.092" "416.414" "67.1513"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.799" "417.121" "67.1513" +
+\i (00:06:07) QtSignal "161.155" "415.477" "67.1513"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.804" "417.127" "67.1514" +
+\i (00:06:07) QtSignal "160.456" "414.778" "67.1514"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.813" "417.135" "67.1513" +
+\i (00:06:07) QtSignal "161.756" "416.078" "67.1513"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.816" "417.139" "67.1513" +
+\i (00:06:07) QtSignal "162.112" "416.434" "67.1513"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.819" "417.141" "67.1513" +
+\i (00:06:07) QtSignal "159.765" "414.558" "67.7268"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.829" "417.151" "67.1497" +
+\i (00:06:07) QtSignal "161.361" "416.035" "67.5813"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.834" "417.155" "67.1485" +
+\i (00:06:07) QtSignal "160.779" "415.452" "67.5801"
+\i (00:06:07) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.841" "417.161" "67.1473" +
+\i (00:06:07) QtSignal "162.137" "416.456" "67.1473"
+\i (00:06:08) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.844" "417.163" "67.1473" +
+\i (00:06:08) QtSignal "162.022" "416.341" "67.1473"
+\i (00:06:08) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.847" "417.166" "67.1473" +
+\i (00:06:08) QtSignal "162.025" "416.344" "67.1473"
+\i (00:06:08) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.85" "417.169" "67.1473" +
+\i (00:06:08) QtSignal "162.027" "416.347" "67.1473"
+\i (00:06:08) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "162.852" "417.172" "67.1473" +
+\i (00:06:08) QtSignal "161.326" "415.645" "67.1473"
+\i (00:06:08) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMouseReleaseEvent "-154" 521 807 574 +
+\i (00:06:08) QtSignal 4 0 0 "145.301" "400.912" "68.7299"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMousePressEvent 350 470 1311 523 4 4 +
+\i (00:06:09) QtSignal 0 "201.493" "463.095" "76.0677"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "201.493" "463.095" "76.0677" +
+\i (00:06:09) QtSignal "201.199" "462.684" "75.9238"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "201.494" "463.097" "76.0681" +
+\i (00:06:09) QtSignal "201.141" "462.745" "76.0681"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "201.495" "463.098" "76.0681" +
+\i (00:06:09) QtSignal "199.968" "460.867" "75.2049"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "201.501" "463.106" "76.0705" +
+\i (00:06:09) QtSignal "198.976" "459.993" "75.3512"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "201.51" "463.116" "76.0726" +
+\i (00:06:09) QtSignal "198.691" "459.123" "74.6338"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "201.52" "463.13" "76.0766" +
+\i (00:06:09) QtSignal "199.406" "460.311" "75.2134"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "201.527" "463.139" "76.079" +
+\i (00:06:09) QtSignal "200.882" "462.376" "75.9352"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "201.53" "463.142" "76.0794" +
+\i (00:06:09) QtSignal "201.412" "463.025" "76.0794"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "201.53" "463.142" "76.0795" +
+\i (00:06:09) QtSignal "201.413" "463.025" "76.0795"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "201.531" "463.143" "76.0795" +
+\i (00:06:09) QtSignal "201.413" "463.025" "76.0795"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMouseReleaseEvent 245 499 1206 552 4 +
+\i (00:06:09) QtSignal 0 0 "201.531" "463.143" "76.0795"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas keyPressEvent 16777249 67108864 false 1
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasWheelEvent 246 499 1207 552 0 67108864 +
+\i (00:06:09) QtSignal "-120"
+\i (00:06:09) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasWheelEvent 246 499 1207 552 0 67108864 +
+\i (00:06:09) QtSignal "-120"
+\i (00:06:10) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasWheelEvent 246 499 1207 552 0 67108864 +
+\i (00:06:10) QtSignal "-120"
+\i (00:06:10) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMousePressEvent 196 438 1157 491 4 4 +
+\i (00:06:10) QtSignal 0 "184.029" "439.687" "68.787"
+\i (00:06:10) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "184.029" "439.687" "68.787" +
+\i (00:06:10) QtSignal "183.75" "439.408" "68.787"
+\i (00:06:10) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "184.03" "439.688" "68.787" +
+\i (00:06:10) QtSignal "184.169" "439.548" "68.446"
+\i (00:06:10) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "184.029" "439.688" "68.7879" +
+\i (00:06:10) QtSignal "185.143" "439.688" "67.4238"
+\i (00:06:10) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "184.026" "439.688" "68.7918" +
+\i (00:06:10) QtSignal "188.619" "440.105" "63.6761"
+\i (00:06:10) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "184.011" "439.685" "68.8062" +
+\i (00:06:10) QtSignal "188.883" "440.937" "64.3726"
+\i (00:06:10) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "183.995" "439.679" "68.8187" +
+\i (00:06:10) QtSignal "186.918" "440.653" "66.4314"
+\i (00:06:11) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "183.986" "439.675" "68.8253" +
+\i (00:06:11) QtSignal "184.821" "439.953" "68.1432"
+\i (00:06:11) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "183.983" "439.674" "68.8273" +
+\i (00:06:11) QtSignal "185.514" "440.37" "67.8041"
+\i (00:06:11) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "183.978" "439.671" "68.8302" +
+\i (00:06:11) QtSignal "188.572" "440.645" "64.3967"
+\i (00:06:11) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "183.963" "439.667" "68.8427" +
+\i (00:06:11) QtSignal "189.531" "441.336" "64.0681"
+\i (00:06:11) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "183.945" "439.66" "68.856" +
+\i (00:06:11) QtSignal "192.158" "442.025" "61.6942"
+\i (00:06:11) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "183.918" "439.649" "68.8762" +
+\i (00:06:11) QtSignal "186.285" "440.067" "66.4889"
+\i (00:06:11) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "183.911" "439.647" "68.883" +
+\i (00:06:11) QtSignal "184.05" "439.508" "68.5419"
+\i (00:06:11) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMouseReleaseEvent 277 539 1238 592 4 +
+\i (00:06:11) QtSignal 0 0 "183.91" "439.648" "68.8839"
+\i (00:06:11) QtSignal pcb3dViewer pcb3dViewerCanvas keyPressEvent 16777249 67108864 false 1
+\i (00:06:11) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasWheelEvent 296 524 1257 577 0 67108864 +
+\i (00:06:11) QtSignal 120
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMousePressEvent 288 530 1249 583 4 4 +
+\i (00:06:12) QtSignal 0 "180.86" "448.766" "83.7874"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.86" "448.766" "83.7874" +
+\i (00:06:12) QtSignal "180.972" "448.655" "83.5146"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.86" "448.766" "83.7881" +
+\i (00:06:12) QtSignal "180.192" "448.989" "84.8795"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.862" "448.766" "83.7851" +
+\i (00:06:12) QtSignal "179.637" "449.546" "86.2406"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.865" "448.764" "83.7781" +
+\i (00:06:12) QtSignal "179.418" "449.766" "86.7793"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.87" "448.761" "83.7697" +
+\i (00:06:12) QtSignal "178.976" "450.655" "88.4079"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.875" "448.756" "83.7567" +
+\i (00:06:12) QtSignal "177.979" "451.652" "90.8503"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.883" "448.748" "83.7367" +
+\i (00:06:12) QtSignal "176.873" "452.757" "93.5587"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.895" "448.736" "83.7091" +
+\i (00:06:12) QtSignal "175.882" "453.749" "95.9866"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.909" "448.722" "83.6746" +
+\i (00:06:12) QtSignal "175.339" "454.737" "97.8619"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.924" "448.705" "83.6347" +
+\i (00:06:12) QtSignal "178.696" "451.378" "89.637"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.93" "448.698" "83.6178" +
+\i (00:06:12) QtSignal "180.373" "449.254" "84.982"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.932" "448.696" "83.6139" +
+\i (00:06:12) QtSignal "180.82" "448.807" "83.8868"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.932" "448.696" "83.6132" +
+\i (00:06:12) QtSignal "180.821" "448.807" "83.886"
+\i (00:06:12) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.932" "448.695" "83.6124" +
+\i (00:06:12) QtSignal "180.821" "448.807" "83.8852"
+\i (00:06:13) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.933" "448.695" "83.6116" +
+\i (00:06:13) QtSignal "180.821" "448.361" "83.3388"
+\i (00:06:13) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.933" "448.696" "83.6124" +
+\i (00:06:13) QtSignal "180.933" "448.251" "83.0668"
+\i (00:06:13) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.933" "448.698" "83.6139" +
+\i (00:06:13) QtSignal "181.045" "448.586" "83.3411"
+\i (00:06:13) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.933" "448.698" "83.6147" +
+\i (00:06:13) QtSignal "180.71" "448.475" "83.6147"
+\i (00:06:13) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.934" "448.699" "83.6147" +
+\i (00:06:13) QtSignal "180.934" "448.253" "83.0691"
+\i (00:06:13) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasPanEvent "180.934" "448.7" "83.6162" +
+\i (00:06:13) QtSignal "180.711" "448.477" "83.6162"
+\i (00:06:13) QtSignal pcb3dViewer pcb3dViewerCanvas CanvasMouseReleaseEvent 282 307 1243 360 4 +
+\i (00:06:13) QtSignal 0 0 "180.935" "448.701" "83.6162"
+\i (00:06:21) zoom fit 
+\t (00:06:21) Grids are drawn 40.0, 40.0 apart 

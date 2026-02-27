@@ -1,0 +1,35 @@
+\t (00:00:49) allegro 17.4 S013 Windows SPB 64-bit Edition
+\t (00:00:49)     Journal start - Tue Mar 21 17:11:00 2023
+\t (00:00:49)         Host=DESKTOP-3FOQ81C User=Zack Pid=24380 CPUs=12
+\t (00:00:49) CmdLine= C:\Cadence\SPB_17.4\tools\bin\allegro.exe
+\t (00:00:49) 
+\d (00:00:49) Design opened: C:/Users/Zack/Tutorial/Lib/symbols/C_200D_100LS_28D.dra
+\i (00:00:49) generaledit 
+\i (00:00:51) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "Start Page"
+\i (00:00:53) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "C_200D_100LS_28D"
+\i (00:00:53) opencd C:/Users/Zack/Tutorial/Lib/symbols/C_200D_100LS_28D.dra 
+\t (00:00:53) Opening existing design...
+\t (00:00:53) Grids are drawn 80.0, 80.0 apart for enhanced viewing.
+\i (00:00:53) trapsize 3
+\d (00:00:53) Design opened: C:/Users/Zack/Tutorial/Lib/symbols/C_200D_100LS_28D.dra
+\i (00:00:54) generaledit 
+\i (00:00:55) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "Start Page"
+\i (00:00:56) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "C_200D_100LS_28D"
+\i (00:00:56) opencd C:/Users/Zack/Tutorial/Lib/symbols/C_RF_TZC3.dra 
+\t (00:00:56) Opening existing design...
+\t (00:00:56) Grids are drawn 160.0, 160.0 apart for enhanced viewing.
+\i (00:00:56) trapsize 6
+\d (00:00:56) Design opened: C:/Users/Zack/Tutorial/Lib/symbols/C_RF_TZC3.dra
+\i (00:00:57) generaledit 
+\i (00:00:58) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "Start Page"
+\i (00:01:04) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "C_RF_TZC3"
+\i (00:01:04) opencd C:/Users/Zack/Tutorial/Handset/pcb/ee174tutorial.brd 
+\t (00:01:05) Opening existing design...
+\i (00:01:05) trapsize 61
+\i (00:01:05) trapsize 62
+\i (00:01:05) trapsize 63
+\t (00:01:05) Grids are drawn 2560.0, 2560.0 apart for enhanced viewing.
+\i (00:01:05) trapsize 54
+\t (00:01:05) Grids are drawn 40.0, 40.0 apart for enhanced viewing.
+\i (00:01:05) trapsize 320
+\t (00:01:05)     Journal end - Tue Mar 21 17:11:16 2023

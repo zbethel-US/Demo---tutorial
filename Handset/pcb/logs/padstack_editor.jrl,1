@@ -1,0 +1,16 @@
+\t (00:00:00) padstack_editor 17.4 S013 Windows SPB 64-bit Edition
+\t (00:00:00)     Journal start - Fri Mar 10 21:02:28 2023
+\t (00:00:00)         Host=DESKTOP-3FOQ81C User=Zack Pid=4916 CPUs=12
+\t (00:00:00) CmdLine= padstack_editor -mpssession Zack -file C:/Users/Zack/AppData/Local/Temp/#Taaaacw02464.tmp -pname BCON100T_LLB_PAD2 -data C:/Users/Zack/AppData/Local/Temp/#Taaaacz02464.tmp
+\t (00:00:00) 
+\d (00:00:02) QtSignal GuidedTabsParent GuidedTabs currentChanged Start
+\d (00:00:03) QtSignal GuidedTabsParent GuidedTabs currentChanged Drill
+\d (00:00:06) QtSignal GuidedDrillTab holeXSize editingFinished "35.0"
+\d (00:00:06) QtSignal GuidedTabsParent GuidedTabs currentChanged "Drill Offset"
+\d (00:00:07) QtSignal GuidedTabsParent GuidedTabs currentChanged "Drill Symbol"
+\d (00:00:09) QtSignal GuidedDrillSymbol FigureDiameter editingFinished "35.0"
+\d (00:00:13) QtSignal GuidedDrillSymbol DrillCharacters editingFinished A
+\d (00:00:14) QtSignal MainWindow UpdateToDesignExit triggered
+\d (00:00:16) QtSignal pseCheckBrowser Close clicked
+\d (00:00:17) QtFillin Yes
+\t (00:00:17)     Journal end - Fri Mar 10 21:02:45 2023

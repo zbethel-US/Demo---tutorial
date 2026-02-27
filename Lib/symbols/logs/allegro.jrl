@@ -1,0 +1,44 @@
+\t (00:31:34) allegro 17.4 S013 Windows SPB 64-bit Edition
+\t (00:31:34)     Journal start - Tue Mar 21 17:41:44 2023
+\t (00:31:34)         Host=DESKTOP-3FOQ81C User=Zack Pid=24380 CPUs=12
+\t (00:31:34) CmdLine= C:\Cadence\SPB_17.4\tools\bin\allegro.exe
+\t (00:31:34) 
+\d (00:31:34) Design opened: C:/Users/Zack/Tutorial/Lib/symbols/C_200D_100LS_28D.dra
+\i (00:31:34) generaledit 
+\i (00:31:35) zoom out 1 
+\i (00:31:35) setwindow pcb
+\i (00:31:35) zoom out 7.6 2.5
+\i (00:31:35) trapsize 6
+\i (00:31:36) zoom out 1 
+\i (00:31:36) setwindow pcb
+\i (00:31:36) zoom out 5.4 2.3
+\i (00:31:36) trapsize 13
+\i (00:31:36) zoom out 1 
+\i (00:31:36) setwindow pcb
+\i (00:31:36) zoom out 4.1 2.0
+\i (00:31:36) trapsize 25
+\i (00:31:36) zoom out 1 
+\i (00:31:36) setwindow pcb
+\i (00:31:36) zoom out 50.3 7.1
+\i (00:31:36) trapsize 51
+\i (00:33:14) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "Start Page"
+\i (00:33:16) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "C_200D_100LS_28D"
+\i (00:33:16) opencd C:/Users/Zack/Tutorial/Lib/symbols/C_RF_TZC3.dra 
+\t (00:33:16) Opening existing design...
+\t (00:33:16) Grids are drawn 160.0, 160.0 apart for enhanced viewing.
+\i (00:33:16) trapsize 6
+\d (00:33:16) Design opened: C:/Users/Zack/Tutorial/Lib/symbols/C_RF_TZC3.dra
+\i (00:33:17) generaledit 
+\i (00:33:20) zoom fit 
+\i (00:33:20) trapsize 34
+\i (00:45:38) color192 
+\i (00:45:38) generaledit 
+\i (00:46:02) QtSignal CVDColorGroup CVDUnusedBox clicked true
+\i (00:46:03) QtSignal CVDColorGroup CVDUnusedBox clicked false
+\i (00:46:03) QtSignal CVDColorGroup CVDUnusedBox clicked true
+\i (00:46:04) QtSignal CVDColorGroup CVDUnusedBox clicked false
+\i (00:46:04) QtSignal CVDColorGroup CVDUnusedBox clicked true
+\i (00:46:07) QtSignal CVDColorGroup CVDUnusedBox clicked false
+\i (00:46:14) QtSignal ColorVisibilityDialog CVDTabs currentChanged Display
+\i (02:10:47) exit 
+\t (02:10:47)     Journal end - Tue Mar 21 19:20:57 2023
